@@ -1,0 +1,130 @@
+a {color:fuchsia;}
+a:hover{color:magenta;}
+
+#accordeon {
+height:100%;
+	width: 92vw;
+	text-align:left;
+	box-shadow: 0 0 10px blue;
+	margin: 10px;
+	background-color:beige;
+	border:2px double gold;
+	overflow-y:auto;
+	text-align:left;
+	}
+#accordeon div {color:snake;}
+#accordeon div:hover{color:blue;}
+
+.acc-head {
+	padding: 5px 10px;
+	background: LightGray;
+	cursor: pointer;
+	height:3.4vh;
+	}
+
+.acc-body {
+overflow-y:auto;
+border:2px solid gold;
+	padding: 5px;
+font-size:2.30vh;
+	margin-bottom: 5px;
+	display: none;
+	 height:100%;
+   line-height:1.2em;
+}
+.acc-body  span{
+text-align:left;
+}
+
+.acc-body  li{
+color:DarkSeaGreen;
+}
+
+summary:hover {cursor:pointer; color:brown;}	
+.lbls{border:1px solid gold;
+    border-radius: 8px;}
+	
+
+	.ishi{
+		top: 50vh; /* Отступ в процентах от верхнего края окна */
+	left: 50vw; /* Отступ в процентах от левого края окна */
+	width: 95vw; /* Ширина блока */
+	height: auto; /* Высота блока */
+	position: absolute; /* Абсолютное позиционирование блока */
+	margin-top: -49.6vh; /* Отрицательный отступ от верхнего края страницы, должен равняться половине высоты блока со знаком минус */
+	margin-left: -49.8vw; /* Отрицательный отступ от левого края страницы, должен равняться половине высоты блока со знаком минус */
+	background-color:beige;
+	border:1px solid navy;
+	background-image:url("../RICE.gif");
+	}
+
+
+	swiper-container{	
+		position:absolute;
+    }
+    .swiper-container {
+    		height:86vh;
+		width:96vw;
+        margin: 5px auto;
+			border:2px solid brown;
+    }
+    .swiper-slide {
+	  slide-height:20%;
+        background: #f1f1f1;
+        color:#000;
+        text-align: center;
+        line-height: 30px;
+		background-image:url("bckg4.gif");
+					border:1px solid cyan;
+			text-align:center;
+	vertical-align:middle;
+	height:80vh;
+	overflow-y:auto;
+	display:flex;
+    }
+	
+	.slide-wrapper{
+	height:84vh;
+	width:95vw;
+		border:1px solid red;
+		background-image:url("RICE.gif");
+		}
+	.swiper-pagination{	display:inline-block;}
+	.swiper-pagination-bullet{
+		width:20px;
+		height:20px;
+		text-align:center;
+		line-height:20px;
+		font-size:2.30vh;
+		color:blue;
+		opacity:1;
+		background:peru;
+				}
+	.swiper-pagination-bullet-active{
+		color:#fff;
+		background:#007aff;
+	}
+   body {
+   margin:0;
+   padding:0;
+   position:absolute;
+   top:0px;
+    background: url('../Styles/fon227.gif');
+	background-color:Cornsilk;
+	width:100vw;
+   }
+
+.pane {
+	PADDING-RIGHT: 40px; BORDER-TOP: #c4df9b 2px solid; 
+	PADDING-LEFT: 0px; BACKGROUND: #edf5e1; PADDING-BOTTOM: 10px; 
+	PADDING-TOP: 11px; POSITION: relative;
+	width:90vw;
+	border:1px solid white;
+	border-radius:20px;
+}
+.pane .delete {
+	RIGHT: 40px; CURSOR: pointer; POSITION: absolute; TOP: 15px
+}
+.gol {font-size:16px; color:maroon; font-style:italic; line-height:1.0em}
+
+	

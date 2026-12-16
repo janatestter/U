@@ -1,0 +1,138 @@
+#for_tabs .site_description {
+	LINE-HEIGHT: 1.5em
+}
+#for_tabs .site_description P {
+	MARGIN-BOTTOM: 5px; TEXT-INDENT: 20px; TEXT-ALIGN: justify
+}
+#for_tabs .site_description UL {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 5px 0px 5px 40px; PADDING-TOP: 0px; LIST-STYLE-TYPE: disc
+}
+.syrt .ui-helper-reset {
+	BORDER-TOP-WIDTH: 0px; PADDING-RIGHT: 0px; PADDING-LEFT: 0px; BORDER-LEFT-WIDTH: 0px; FONT-SIZE: 100%; BORDER-BOTTOM-WIDTH: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; LINE-HEIGHT: 1.3; PADDING-TOP: 0px; LIST-STYLE-TYPE: none; BORDER-RIGHT-WIDTH: 0px; TEXT-DECORATION: none; outline: 0
+}
+.syrt .ui-accordion .ui-accordion-header {
+	MARGIN-TOP: 1px; CURSOR: pointer; ZOOM: 1; POSITION: relative
+}
+.syrt .ui-accordion .ui-accordion-li-fix {
+	DISPLAY: inline
+}
+.syrt .ui-accordion .ui-accordion-header-active {
+	BORDER-BOTTOM-WIDTH: 0px! important
+}
+.syrt .ui-accordion .ui-accordion-header A {
+	PADDING-RIGHT: 0.5em; DISPLAY: block; PADDING-LEFT: 0.7em; FONT-SIZE: 1em; PADDING-BOTTOM: 0.5em; PADDING-TOP: 0.5em
+}
+.syrt .ui-accordion-icons .ui-accordion-header A {
+	PADDING-LEFT: 2.2em
+}
+.syrt .ui-accordion .ui-accordion-header .ui-icon {
+	MARGIN-TOP: -8px; LEFT: 0.5em; POSITION: absolute; TOP: 50%
+}
+.syrt .ui-accordion .ui-accordion-content {
+	BORDER-TOP-WIDTH: 0px; PADDING-RIGHT: 2.2em; MARGIN-TOP: -2px; DISPLAY: none; PADDING-LEFT: 2.2em; MARGIN-BOTTOM: 2px; PADDING-BOTTOM: 1em; OVERFLOW: auto; PADDING-TOP: 1em; ZOOM: 1; POSITION: relative; TOP: 1px
+}
+.syrt .ui-accordion .ui-accordion-content-active {
+	DISPLAY: block
+}
+.syrt .ui-widget {
+	FONT-SIZE: 1.1em; FONT-FAMILY: Verdana,Arial,sans-serif
+}
+.syrt .ui-widget .ui-widget {
+	FONT-SIZE: 1em
+}
+.syrt .ui-widget-content {
+	BORDER-RIGHT: #aaaaaa 1px solid; BORDER-TOP: #aaaaaa 1px solid; BACKGROUND: url(images/ui-bg_flat_75_ffffff_40x100.png) #ffffff repeat-x 50% 50%; BORDER-LEFT: #aaaaaa 1px solid; COLOR: #222222; BORDER-BOTTOM: #aaaaaa 1px solid
+}
+.syrt .ui-widget-content A {
+	COLOR: #222222
+}
+.syrt .ui-state-default {
+	BORDER-RIGHT: #d3d3d3 1px solid; BORDER-TOP: #d3d3d3 1px solid; FONT-WEIGHT: normal; BACKGROUND: url(images/ui-bg_glass_75_e6e6e6_1x400.png) #e6e6e6 repeat-x 50% 50%; BORDER-LEFT: #d3d3d3 1px solid; COLOR: #555555; BORDER-BOTTOM: #d3d3d3 1px solid
+}
+.syrt .ui-widget-content .ui-state-default {
+	BORDER-RIGHT: #d3d3d3 1px solid; BORDER-TOP: #d3d3d3 1px solid; FONT-WEIGHT: normal; BACKGROUND: url(images/ui-bg_glass_75_e6e6e6_1x400.png) #e6e6e6 repeat-x 50% 50%; BORDER-LEFT: #d3d3d3 1px solid; COLOR: #555555; BORDER-BOTTOM: #d3d3d3 1px solid
+}
+.syrt .ui-state-default A {
+	COLOR: #555555; TEXT-DECORATION: none
+}
+.syrt .ui-state-default A:link {
+	COLOR: #555555; TEXT-DECORATION: none
+}
+.syrt .ui-state-default A:visited {
+	COLOR: #555555; TEXT-DECORATION: none
+}
+.syrt .ui-state-hover {
+	BORDER-RIGHT: #999999 1px solid; BORDER-TOP: #999999 1px solid; FONT-WEIGHT: normal; BACKGROUND: url(images/ui-bg_glass_75_dadada_1x400.png) #dadada repeat-x 50% 50%; BORDER-LEFT: #999999 1px solid; COLOR: #212121; BORDER-BOTTOM: #999999 1px solid
+}
+.syrt .ui-widget-content .ui-state-hover {
+	BORDER-RIGHT: #999999 1px solid; BORDER-TOP: #999999 1px solid; FONT-WEIGHT: normal; BACKGROUND: url(images/ui-bg_glass_75_dadada_1x400.png) #dadada repeat-x 50% 50%; BORDER-LEFT: #999999 1px solid; COLOR: #212121; BORDER-BOTTOM: #999999 1px solid
+}
+.syrt .ui-state-focus {
+	BORDER-RIGHT: #999999 1px solid; BORDER-TOP: #999999 1px solid; FONT-WEIGHT: normal; BACKGROUND: url(images/ui-bg_glass_75_dadada_1x400.png) #dadada repeat-x 50% 50%; BORDER-LEFT: #999999 1px solid; COLOR: #212121; BORDER-BOTTOM: #999999 1px solid
+}
+.syrt .ui-widget-content .ui-state-focus {
+	BORDER-RIGHT: #999999 1px solid; BORDER-TOP: #999999 1px solid; FONT-WEIGHT: normal; BACKGROUND: url(images/ui-bg_glass_75_dadada_1x400.png) #dadada repeat-x 50% 50%; BORDER-LEFT: #999999 1px solid; COLOR: #212121; BORDER-BOTTOM: #999999 1px solid
+}
+.syrt .ui-state-hover A {
+	COLOR: #212121; TEXT-DECORATION: none
+}
+.syrt .ui-state-hover A:hover {
+	COLOR: #212121; TEXT-DECORATION: none
+}
+.syrt .ui-state-active {
+	BORDER-RIGHT: #aaaaaa 1px solid; BORDER-TOP: #aaaaaa 1px solid; FONT-WEIGHT: normal; BACKGROUND: url(images/ui-bg_glass_65_ffffff_1x400.png) #ffffff repeat-x 50% 50%; BORDER-LEFT: #aaaaaa 1px solid; COLOR: #212121; BORDER-BOTTOM: #aaaaaa 1px solid
+}
+.syrt .ui-widget-content .ui-state-active {
+	BORDER-RIGHT: #aaaaaa 1px solid; BORDER-TOP: #aaaaaa 1px solid; FONT-WEIGHT: normal; BACKGROUND: url(images/ui-bg_glass_65_ffffff_1x400.png) #ffffff repeat-x 50% 50%; BORDER-LEFT: #aaaaaa 1px solid; COLOR: #212121; BORDER-BOTTOM: #aaaaaa 1px solid
+}
+.syrt .ui-state-active A {
+	COLOR: #212121; TEXT-DECORATION: none
+}
+.syrt .ui-state-active A:link {
+	COLOR: #212121; TEXT-DECORATION: none
+}
+.syrt .ui-state-active A:visited {
+	COLOR: #212121; TEXT-DECORATION: none
+}
+.syrt .ui-widget :active {
+	outline: none
+}
+.syrt .ui-icon {
+	BACKGROUND-IMAGE: url(images/ui-icons_222222_256x240.png); WIDTH: 16px; HEIGHT: 16px
+}
+.syrt .ui-widget-content .ui-icon {
+	BACKGROUND-IMAGE: url(images/ui-icons_222222_256x240.png)
+}
+.syrt .ui-widget-header .ui-icon {
+	BACKGROUND-IMAGE: url(images/ui-icons_222222_256x240.png)
+}
+.syrt .ui-state-default .ui-icon {
+	BACKGROUND-IMAGE: url(images/ui-icons_888888_256x240.png)
+}
+.syrt .ui-state-hover .ui-icon {
+	BACKGROUND-IMAGE: url(images/ui-icons_454545_256x240.png)
+}
+.syrt .ui-state-focus .ui-icon {
+	BACKGROUND-IMAGE: url(images/ui-icons_454545_256x240.png)
+}
+.syrt .ui-icon-triangle-1-e {
+	BACKGROUND-POSITION: -32px -16px
+}
+.syrt .ui-icon-triangle-1-s {
+	BACKGROUND-POSITION: -64px -16px
+}
+.syrt .ui-corner-top {
+	moz-border-radius-topleft: 4px; webkit-border-top-left-radius: 4px; border-top-left-radius: 4px; moz-border-radius-topright: 4px; webkit-border-top-right-radius: 4px; border-top-right-radius: 4px
+}
+.syrt .ui-corner-bottom {
+	moz-border-radius-bottomleft: 4px; webkit-border-bottom-left-radius: 4px; border-bottom-left-radius: 4px; moz-border-radius-bottomright: 4px; webkit-border-bottom-right-radius: 4px; border-bottom-right-radius: 4px
+}
+.syrt .ui-corner-right {
+	moz-border-radius-topright: 4px; webkit-border-top-right-radius: 4px; border-top-right-radius: 4px; moz-border-radius-bottomright: 4px; webkit-border-bottom-right-radius: 4px; border-bottom-right-radius: 4px
+}
+.syrt .ui-corner-left {
+	moz-border-radius-topleft: 4px; webkit-border-top-left-radius: 4px; border-top-left-radius: 4px; moz-border-radius-bottomleft: 4px; webkit-border-bottom-left-radius: 4px; border-bottom-left-radius: 4px
+}
+.syrt .ui-corner-all {
+	moz-border-radius: 4px; webkit-border-radius: 4px; border-radius: 4px
+}

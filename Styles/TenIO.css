@@ -1,0 +1,131 @@
+      #dene{width:99vw;
+     height:90vh;
+		position:fixed;
+    }
+
+#tablo
+{height:85vh;
+ width:96vw;
+    text-align: center;
+    background-color:#EEE8AA;
+    margin-left: auto;
+    margin-right: auto;
+	border:1px solid cyan;
+  }
+ 
+#output
+{ border:none; 
+ height:84.4vh;
+ width:95vw;
+ table-layout:fixed; 
+ 	overflow:auto;
+ background-color:#FAFAD2;
+font-size:22px;
+text-align:left;
+ valign:top;
+ position:absolute;
+}
+
+#mvi{ 
+top:83vh;
+height:5vh; 
+valign:bottom;
+ bgcolor:#D1EEEE; 
+ border:2px;
+position:absolute; 
+}
+
+#TIM{border:1px double navy; 
+height:10vh;
+width:94vw;
+valign:bottom;
+align:center;
+}
+#prepol{
+	font-size:0.9em;
+}
+   .knop {
+    position: fixed;
+    left:40%; 
+    top:2%; 
+    padding: 0px;
+    background-color: #ff; 
+    border: 1px solid #333; 
+    display:none;
+   }
+       .vopr
+        {
+            width:100%;
+            height:18%;
+            background: #FFFACD;
+            font-size:1.6em;
+			text-align:left;
+			color:#B22222;
+        }
+
+        .cotv
+        {
+            width: 100%;
+            height:13%;
+            background:#D1EEEE;
+                color: navy;
+            font-size:24px;
+			colspan:2;
+                    }
+      
+            .btn{ 
+      width:34px;
+      height:20%; 
+      font-size:16px; 
+      font-family:'Times New Roman';
+      horizontal-align:center;
+      vertical-align:middle;
+       border-width :2;
+         }
+		 
+       .bok
+        {
+             width: 10%;
+             background-color: Beige;
+            border:1 solid maroon;
+        vertical-align:middle;
+        color:red ;
+           font-size:24px;
+         }
+                                
+        .bok0
+        {
+             width: 36px;
+                   height:18%;
+            background-color: Ivory1;  //Beige;
+          vertical-align:middle;
+        color:DarkOliveGreen;
+        font-size:1.4em;
+       }
+
+.bat{background-color:LightCyan;}	   
+.msyrt{
+	   width:100%;
+	   height:22px;
+	   font-family:Times New Roman;
+	   font-size:14px;
+	   color:magenta;
+	   background-color:inherit;
+	   }
+#asty{height:4vh;
+width:96vw;}
+
+#svari, #skvo{background:inherit;}	   
+.E1{font-size:0.9em;
+background-color:inherit;
+width:100%;
+}	   
+.E2{font-size:0.8em;
+color:Gray;
+background-color:inherit;
+width:60px;
+}
+.E3{ font-size:0.5em;
+background-color:inherit;
+width:100%;
+}
