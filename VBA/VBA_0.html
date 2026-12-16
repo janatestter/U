@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html>
+<head>
+ 	<title>0-VBAда программалау, негізгі ұғымдар</title>
+	<meta name="keywords" content="VBA,Макрос,VBA объекті,модул,процедура,функция,VBA редакторы">
+ <meta name="description" content="VBA-да программалау,Word,Excel туралы алғашқы мәліметтер">
+ <meta charset="Utf-8" />    
+ <meta name="yandex-verification" content="b6342b656746330a" /> 
+ <meta name="google-site-verification" content="5hjGpOn2Z0sJOXHTZkZTbKN5ZCpV0RJNbbpj9yLz1CY" />
+   <meta name="viewport" content="initial-scale=1.0;
+    minimum-scale=1.0;
+    width=device-width,
+    height=device-height,
+    user-scalable=yes" /> 
+
+<link rel="canonical" href="https://a2asai.free.je/VBA/VBA_0.html" />
+	
+<LINK href="vba.css" type=text/css rel=stylesheet>	
+	<script src="../Scripts/jquery.min.js"></script>	
+	<script src="../forSMT/jquery.ui.widget.js"></script>
+  <style  type="text/css">
+#boda{
+width:98vw;
+ height:100%;
+ position:absolute;
+ border:0px solid red;
+ overflow:scroll;
+ }
+.glt{width:97vw;
+height:90vh;
+border:1px solid cyan;
+border-collapse:collapse;
+overflow:auto;
+position:absolute;
+top:3vh;
+ overflow:scroll;
+} 
+
+#lcol{
+position:fixed;
+top:0;
+ height:100%;
+background-color:beige;
+z-index:99;
+width:0vw;
+padding:10px;
+display:none;
+cursor:hover;
+opacity:1;
+}
+#pcol{
+position:fixed;
+
+padding:10px;
+overflow:auto;
+vertical-align:top;
+text-align:left;
+display:none;
+top:0vh;
+ height:100%;
+left:40vw;
+width:80vw;
+z-index:99;
+border:1px solid brown;
+background-color:beige;
+opacity:1;
+}
+.abz{
+border:1px solid green;}
+a{color:green;}
+a:hover{color:red;
+}
+#opener{
+border:2px double blue;
+text-align:center;
+display:none;
+background-color:khaki;
+}
+</style>
+
+
+<script type="text/javascript" >
+$.fx.speeds._default = 0;
+$(document).ready(function()
+{
+$(".submenu").mousemove(function(){$(".submenu").show();})
+$(".submenu").mouseout(function(){$(".submenu").hide();})
+$(".account").mouseover(function(){$(".submenu").show();})
+$(".account").mouseout(function(){$(".submenu").hide();});
+
+//Mouseup textarea false
+$(".submenu").mouseup(function()
+{
+return false
+});
+$(".account").mouseup(function()
+{
+return false
+});
+//Textarea without editing.
+$(document).mouseup(function()
+{
+//$(".submenu").hide();
+$(".account").attr('id', '');
+});
+});
+	</script>		
+	
+<script type="text/javascript" >
+var shl,shr;
+$(document).ready(function()
+{
+
+$("#lcol").css("height",$(".glt").height());
+$("#pcol").css("height",$(".glt").height());
+
+ $("#TS").css("top",$(".glt").css("top")); 
+ 
+$("#TS").css("height",((screen.width>420)?28:60)+"vh");
+$("#rts").css("height",((screen.width>420)?27:59)+"vh");
+
+$("#TS").css("width",((screen.width>420)?30:80)+"vw");
+$("#rts").css("width",((screen.width>420)?30:80)+"vw");
+
+$("#TS").css("left",((screen.width>420)?40:10)+"vw");
+
+shl=((screen.width<420)?60:25) +"vw";
+shr=((screen.width<420)?22:66)+"vw";
+});
+	//    $("#syrt").stop().animate({ scrollLeft: $('#der'+par).offset().left - $("#syrt").offset().left + $("#syrt").scrollLeft()-6 });
+
+	</script>		
+
+	</head>
+<body  id="boda" background="../bckg4.gif" style="background-color: rgb(238, 255, 255);">
+<form id="form1">
+<img style="position:absolute;top:0vh;left:3vw;" id="lbag" src="../suretter/hab32.png"  
+onmousemove='$("#lbag").css("display","none");$("#lcol").show(); $("#lcol").animate({left:"0vw",width:shl});
+$("#pcol").hide();$(this).hide(); $("#opener").css("display","block");  ' />
+
+<div id="lcol" rowspan="2" valign="top">
+<p align="center" style="color:maroon; font-family:Times New Roman; font-size:18px;">Программалаушылар фолклорынан...</p>
+<p style="color:maroon; font-family:Times New Roman; font-size:14px;">
+"Не трожь работающую программу."<br>
+Қазақшалағанда:<br>
+"Бәлелі жерге бармағыңды абайла...!"</p>
+<div class="demo" style="left:0px;" >
+<label onclick='$("#TS").css("display","inline-table");$(this).css("display","none");' 
+id="opener" >Тағы өлен</label></div>
+<div >
+<p style="color:fuchsia; font-size:14px;">Тағы Сұлтанмахмұттың өлеңін көрем десеңіз осы батырманы басыңыз.</p>
+<p style="font-size:18px;"><A href="VBA_1.html"  title="Бұл саған керек болар">Қазақ тіліне Макрос.</a></p>
+</div>
+
+</div>
+
+
+<img  style="position:absolute;top:0vh;left:93vw;" id="pbag" src="../suretter/eskertu32.png"  
+onmouseover=' $("#pcol").show();
+$("#pcol").css("left","101vw");  
+$("#pcol").animate({left:shr});
+$("#lcol").css("display","none");
+$("#pbag").css("display","none");$(this).hide();' />
+
+
+	
+<div id="pcol" valign="top"
+ style="position:fixed;top:0;display:none;background-color:beige;z-index:99;" >
+ <br>
+		<div class="dropdown">
+	<a class="account" >
+	<span class="Tglgu">Тақырыпта жылжу</span>
+	</a>
+	<div class="submenu" style="display: none; ">
+	  <ul class="root">
+<li >
+      <a href=../index.html >Сайт басына</a>
+	    </li>
+	    <li >
+	      <a href="VBA_0.html">Негізгі ұғымдарға</a>
+	    </li>
+	   <li >
+	      <a href="VBA_1.html">Дерек типтеріне</a>
+	    </li>
+	    <li>
+	      <a href="VBA_2.html">Қарапайым типтерге</a>
+	    </li>
+	    <li>
+	      <a href="VBA_3.html">Күрделі типтерге</a>
+	    </li>
+		<li>
+	      <a href="VBA_4.html">Басқарушы структураларына</a>
+	    </li>
+		<li>
+	      <a href="VBA_6.html">Макротілде программалауға</a>
+	    </li>
+		<li>
+	   <a href="VBA_7.html">Қазақ мәтіні мен макростар туралы</a>
+	    </li>
+	<li>
+	      <a href="ForMACROS.html">Макростарға сілтемелер</a>
+	    </li>
+	</ul>
+	</div>
+	</div>
+ <br> <br>	
+
+ <img src="../240ReclamProg.gif" />
+ 
+<div >
+<span style="text-align:left;color:blue;font-size:10px;font-family:Times New Roman;font-weight:bold;"><i>
+...Қазақ тілі – қазақтың ана тілі,<br> 
+Бірақ оған адам аз бас иетін. <br> 
+Қазақ тілі – қазақтың дара тілі, <br> 
+Кейбіреулер түсінбес қасиетін. <br> 
+Кейбіреулер өз тілін шұбарлайды, <br> 
+Орыс тілі сіңген ғой санамызға. <br> 
+Неге олар «тілім» деп қуанбайды, <br> 
+Шынымен-ақ басқа боп барамыз ба? ...<br></i></span>
+ Сұлтанмахмұт Торайғыров
+</div>
+<br><font size=3><A href="https://1drv.ms/u/c/5eb30f0563b61d6f/IQCPhFFvBvykSY1DU6-6jS6NASiownLd7UfvFbDvb_2HRok?e=EohaYn">Интернеті жоқ ауылдардың<br> мұғалімдеріне мына тестер<br> қолайлы келеді</a></font>
+</font>	</div>
+</div>
+
+
+
+
+<div id="QQQ" style="border:0px solid blue;top:3vh;display:block;z-index:0;
+position:absolute;left:0;width:99vw;height:80vh;" 
+ onmouseover='
+  $("#lcol").animate({left:("-"+shl),width:"0vw"});
+ $("#lbag").css("display","block"); 
+ $("#pcol").animate({left:"101vw"});
+ $("#pbag").css("display","block");
+ ' >
+
+<table class="glt" table-layout=fixed><tr  valign="top">
+<td align="left" class="abz"><br>
+<p align="center">
+<font color="#0080A0" size=5><i>VBA-ның негізгі ұғымдары <b>
+</i></font></p>
+<p>VBA-толық біркелілелінген программалау тілі және де түгелге жуық
+біркелілелінген жасау ортасы  болып келеді.  Ол, BASIC-тің бір диалектісі болатыны, өзінің атауынанақ байқалып тұр.  
+Бірақ, оған қарамастан, бұл тіл объектіге бағытталған тіл бола тұра, объектілік модель мен көп қолданылар кодқа 
+қатынасты мағналы  мүмкіншіліктерді қамтиты. Сол себептен, бұл тілдің көмегімен жетерлікті дер күрделі жобаларды жүзеге асыруға болады.
+Visual Basic for Application - ActiveX басқару элементтері арқылы кеңейуне мүмкіншілік алатын ашық система.
+VBA мен жұмыс істер алдында оның негізгі ұғымдары мен құралдарын біліп алған орынды. 
+Біріншіден VBA-ортасы мен VBA-тілін айқын айыра білу керек.
+Мақаланың мәтін мазмұнын қалыптастырар кезде әрқайсысын ашық атап отырамыз, бірақ, кей кезде, олар мәтін астарынан өзі сезіліп тұрар.
+Ортаға келгенде, BASIC-редакторды көру керек. Оның көмегімен Сіз программаңыздың мәтінін жасайсыз, түзейсіз, оқу-жазу амалдарын 
+орындайсыз.
+Біртұтас болып, белгілі күрделі істі орындататын нүсқаулардың тізбегін қарапайым пайдаланушының көзқарасында МАКРОС дейді. 
+Макростарды жазып-түзетудың әдістері осы редактор арқылы жүзеге асырылады.
+<tr><td class="abz"><p align="left"><font size="4" color="Green"><i><b>
+<Center>ЖОБА</center></font></b><font size="3" color="#AA0044"><IL>
+<li>VBA ортасында пайда болатын, жасалынатын зат (өнім) - жоба. Жоба деген - бөлек файл, мысалы Word-тың құжаты, Excel-дің кітабы немесе 
+Power Point-тың презентациясы. Accses-тің деректер базасын да жоба деуге келеді.
+<li>Жоба өз ішінде әртүрлі құрамдық бөлшектерді қамтиты - жұмыс кітабының парақтарын(бетін), құжаттарды, слайдтарды ..., 
+және де модулдерді, класс модулдерін, формаларды (қалыптарды).
+<li>AxtiveX элементтері де жоба ішінді бола алады.
+<li>VBA жобасы редактор ортасында жасалынбайды. Ол тек MS Office құрамындағы 
+компонент арқылы жасаланылады: құжат, жұмыс кітабы, презентация немесе деректер базасы түрінде.
+</IL>
+</td></tr>
+</p></td></tr>
+<div align="center">
+
+<tr><td class="abz"><p align="left"><font size="4" color="Green"><i><b>
+<Center>Модул </center></font></b><font size="3" color="#AA0044"><IL>
+Модул (программалық модул) шексіз санды процедура мен функциялардан тұрады.
+<li>Модул айнымалыларды жариалаулаға мүмкіндік береді. <li>Модул ішінде жарияланған айнымалыға модулдің кезкелген жерінен 
+жетуге болады. 
+<li>Модул, ортаның Insert мәзіріндегі  Module командасы арқылы жасалынады. Макрос жазған кезде модул өзінен өзі жасалады, егер бұрын жасалмаған болса.
+<li>Жоба терезесінде объект (құжаттың, кітаптың ж.с.с. ) атын қос шерту амалы арқылы, осы объктің уақиғаларын өндеіуш-процедураларын орналастыратуға бөлінген модул жасалады.
+Барлық мүмкін уақиғалардың тізімі арнайы терезеде беріледі (Code терезесі).  Кезкелген  объектте бір ғана мұндай модул бола алады.</il>
+</td></tr>
+<tr><td class="abz"><p align="left"><font size="4" color="Green"><i><b>
+<Center>Процедуралар мен функциялар</center></font></b><font size="3" color="#AA0044"><IL>
+<li>Процедуралар мен функциялар - программалық кодтарды қамтитын орындар.
+Шептен бөлек тұратын, бірнеше арнайы қажеттігі бар, операторлар мен деректердің жариалаулары және  деректердің типтерінің жариалаулары болса, қалған басқа операторлар (нұсқаулар)
+жаппай тек прцедуралар мен функциялар ішінде пайдаланыла алады.
+<li>Процедуралар мен фунциялар бірі бірін шақыра алады.
+<li>Excel мен  Access-те функциялар нәтижелерін параққа, қалыпқа немесе баяндамаға орналастыруға қолданыла алынады.</il>
+</td></tr>
+<tr><td class="abz"><p align="left"><font size="4" color="Green"><i><b>
+<Center>МЕТОДТАР</center></font></b><font size="3" color="#AA0044"><IL>
+<li>Әр объект методтарға иеленеді.
+<li>Методтар объектімен осы текті объектілерге қарастырылған амалдарды орындауға жұмсалынады.</il>
+<li>Объектке қолданатын методтар: ұяшықты ерекшелендіру, жазуды жою, ерекшелінген мәтінді алмасу буферіне көшірмелеу, презентацияны іске қосу.</il>
+<li>Объект пен методтар атаулары нүктемен ажыратылады және де сол таңба арқылы логикалық бірлесуге ұрықсат алады.
+Мысалдар:
+<ol><li>Кітапқа жаңа парақ (бет) қосатын қарапайым метод: Sheets.Add
+ <li>Ағымдағы ұяшықтан оң жағына 5 ұяшық ауытқыған, мөлшері 3x2 болатын, ауданды ерекшелендіретін қамтылған методты шақыру: ActiveCell.Offset(0,5).Resize(3,2).Select</ol>
+</il>
+</td></tr>
+<tr><td class="abz"><p align="left"><font size="4" color="Green"><i><b>
+<Center>УАҚИҒАЛАР</center></font></b><font size="3" color="#AA0044"><IL>
+<li>Кейбір объекттер уақиғаларға жауап қайтара алады.Ол үшін программа кодында осы уақиғаға арналған өндеуш-процедура ескерілуі керек. 
+Уақиға орын алысымен, бірден осы процедура өзінен-өзі орындала жөнеледі.
+<li>Уақиғалар мысалдары: жұмыс кітабын ашу, құжатты жасау, алаң мазмұнын өзгерту.
+<li>Уақиғаның өндеуіш процедуралары құжаттарға, қалыпқа, жұмыс кітаптары мен беттеріне, және де басқару элементтеріне арнап жазылады (оның ішінде  ActveX элементтері бар) </il>
+<li>Программалау ортасында объекттердің уақиғаларын ескеріп программалау, "бұрынғы әдістермен" салыстырғанда, әлдекандай ілгері нәтиже береді. </il>
+</td></tr>
+<tr><td class="abz"><p align="left"><font size="4" color="Green"><i><b>
+<Center>КОЛЛЕКЦИЯЛАР</center></font></b><font size="3" color="#AA0044"><IL>
+<li>Біркелкі объекттер <u>коллекция</u> деп аталатын арнайы түрдегі тізімдерге бірігіп қосылуы мүмкін.
+<li>Коллекциялардың көпшілігінің құрамын қосу, алып тастау амалдары арқылы өзгертуге болады.
+<ol><li>Жұмыс кітабына бет қосу: Sheets.Add
+<li>Кітаптың бірінші бетін жою: Sheets(1).Delete
+</ol>
+<li>Коллекция элементіне (мүшесіне) жету оның реттік номері немесе атауы арқылы жүзеге асады
+<ol><li>Номері арқылы жету: Sheets(1).Name="Мысал"
+<li>Аты арқылы жету: Sheets("Мысал").Active
+</ol></il>
+<li>Коллекциялар мен олардың VBA тарапынан қолдау табуы  объекттермен көпшілік операцияларын орындауға мүмкіндік береді, 
+және біркелкі деректер арасында іздестіруді өткізуге көмегі зор.</il>
+</td></tr></i></b>
+<tr><td class="abz"><p align="left"><font size="4">
+<Center><A href="VBA_1.html">Деректердің типтері мен операциялары</a></center></font>
+</td></tr>
+</font></p></div>
+</td>
+</table>
+</div>
+
+
+<div id="TS" 
+style="border:3px solid gold;position:fixed;z-index:999;display:none;opacity:1;
+overflow:auto;left:10vw;top:0px;background-color:lavender;text-align:center;"  
+onclick='$(this).css("display","none"); $("#opener").css("display","block"); ' title=''Мені соғып жап''>
+<DIV id="rts" style="overflow:auto;padding:1vw;">
+<table style="width:inherit;">
+<tr><td style="background-color:lightblue;text-align:center;">СҰЛТАНМАХМУТ</yd></tr>
+<tr >
+<td style="border:0px solid red;text-align:center;width:inherit;
+color:brown;font-size:16px;font-weight:normal;">
+<div style="position:relative; text-align:left;border:0px solid red;">
+Қараңғы қазақ көгіне<br>Өрмелеп шығып, күн болам!<br>Қараңғылықтың көгіне<br>Күн болмағанда, кім болам?...
+</div></td></tr>
+<tbody></table>
+</DIV>
+</form>
+
+
+<div id="san" style="display: none;">
+        <!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+    (function (m, e, t, r, i, k, a) {
+        m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+        k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+    })
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(99545770, "init", {
+        clickmap: true,
+        trackLinks: true,
+        accurateTrackBounce: true
+    });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/99545770" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+ 
+        <!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+    (function (m, e, t, r, i, k, a) {
+        m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+        k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+    })
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(103496518, "init", {
+        clickmap: true,
+        trackLinks: true,
+        accurateTrackBounce: true
+    });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/103496518" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function (d, w, c) {
+        (w[c] = w[c] || []).push(function() {
+            try {
+                w.yaCounter10909876 = new Ya.Metrika({id:10909876, enableAll: true});
+            } catch(e) {}
+        });
+    
+        var n = d.getElementsByTagName("script")[0],
+            s = d.createElement("script"),
+            f = function () { n.parentNode.insertBefore(s, n); };
+        s.type = "text/javascript";
+        s.async = true;
+        s.src = (d.location.protocol == "https:" ? "https:" : "http:") + "//mc.yandex.ru/metrika/watch.js";
+
+        if (w.opera == "[object Opera]") {
+            d.addEventListener("DOMContentLoaded", f);
+        } else { f(); }
+    })(document, window, "yandex_metrika_callbacks");
+</script>
+<noscript><div><img src="//mc.yandex.ru/watch/10909876" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function (d, w, c) {
+        (w[c] = w[c] || []).push(function() {
+            try {
+                w.yaCounter21623668 = new Ya.Metrika({id:21623668,
+                    clickmap:true,
+                    trackLinks:true,
+                    accurateTrackBounce:true});
+            } catch(e) { }
+        });
+
+        var n = d.getElementsByTagName("script")[0],
+            s = d.createElement("script"),
+            f = function () { n.parentNode.insertBefore(s, n); };
+        s.type = "text/javascript";
+        s.async = true;
+        s.src = (d.location.protocol == "https:" ? "https:" : "http:") + "//mc.yandex.ru/metrika/watch.js";
+
+        if (w.opera == "[object Opera]") {
+            d.addEventListener("DOMContentLoaded", f, false);
+        } else { f(); }
+    })(document, window, "yandex_metrika_callbacks");
+</script>
+<noscript><div><img src="//mc.yandex.ru/watch/21623668" style="position:absolute; left:-9999px;" alt="" />
+</div></noscript>
+<!-- /Yandex.Metrika counter -->
+ </div>
+
+
+</body>
+</html>
+

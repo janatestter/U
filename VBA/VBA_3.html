@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>3-VBAда деректерді өндеу ұғымдары</title>
+	 <meta  charset="Utf-8" />    
+ <meta name="keywords" content="VBA,арифметикалық операциялар,логикалық операциялар,салыстыру операциялары,біріктіру операциялар">
+ <meta name="description" content="VBAда деректерді өндеу туралы қысқаша мағлұмат">
+ <meta name="yandex-verification" content="b6342b656746330a" /> 
+ <meta name="google-site-verification" content="5hjGpOn2Z0sJOXHTZkZTbKN5ZCpV0RJNbbpj9yLz1CY" />
+   <meta name="viewport" content="initial-scale=1.0;
+    minimum-scale=1.0;
+    width=device-width,
+    height=device-height,
+    user-scalable=yes" /> 
+	
+			
+<LINK href="vba.css" type=text/css rel=stylesheet>	
+<link rel="canonical" href="https://a2asai.free.je/VBA/VBA_3.html" />
+
+	<script src="../Scripts/jquery.min.js"></script>	
+	<script src="../forSMT/jquery.ui.widget.js"></script>
+  <style  type="text/css">
+#boda{
+width:98vw;
+ height:100%;
+ position:absolute;
+ border:0px solid red;
+ overflow:scroll;
+ }
+.glt{width:97vw;
+height:90vh;
+border:1px solid cyan;
+border-collapse:collapse;
+overflow:auto;
+position:absolute;
+top:3vh;
+ overflow:scroll;
+} 
+
+#lcol{
+position:fixed;
+top:0;
+ height:100%;
+background-color:beige;
+z-index:99;
+width:0vw;
+padding:10px;
+display:none;
+cursor:hover;
+opacity:1;
+}
+#pcol{
+position:fixed;
+
+padding:10px;
+overflow:auto;
+vertical-align:top;
+text-align:left;
+display:none;
+top:0vh;
+ height:100%;
+left:40vw;
+width:80vw;
+z-index:99;
+border:1px solid brown;
+background-color:beige;
+opacity:1;
+}
+.abz{
+border:1px solid green;}
+a{color:green;}
+a:hover{color:red;
+}
+#opener{
+border:2px double blue;
+text-align:center;
+display:none;
+background-color:khaki;
+}
+</style>
+
+
+<script type="text/javascript" >
+$(document).ready(function()
+{
+$(".submenu").mousemove(function(){$(".submenu").show();})
+$(".submenu").mouseout(function(){$(".submenu").hide();})
+$(".account").mouseover(function(){$(".submenu").show();})
+$(".account").mouseout(function(){$(".submenu").hide();});
+
+//Mouseup textarea false
+$(".submenu").mouseup(function()
+{
+return false
+});
+$(".account").mouseup(function()
+{
+return false
+});
+//Textarea without editing.
+$(document).mouseup(function()
+{
+//$(".submenu").hide();
+$(".account").attr('id', '');
+});
+});
+	</script>		
+	
+<script type="text/javascript" >
+$.fx.speeds._default = 0;
+var shl,shr;
+$(document).ready(function()
+{
+
+$("#lcol").css("height",$(".glt").height());
+$("#pcol").css("height",$(".glt").height());
+
+ $("#TS").css("top",$(".glt").css("top")); 
+ 
+$("#TS").css("height",((screen.width>420)?76:80)+"vh");
+$("#rts").css("height",((screen.width>420)?75:80)+"vh");
+
+$("#TS").css("width",((screen.width>420)?44:80)+"vw");
+$("#rts").css("width",((screen.width>420)?44:80)+"vw");
+
+$("#TS").css("left",((screen.width>420)?20:10)+"vw");
+
+shl=((screen.width<420)?60:25) +"vw";
+shr=((screen.width<420)?22:66)+"vw";
+});
+	//    $("#syrt").stop().animate({ scrollLeft: $('#der'+par).offset().left - $("#syrt").offset().left + $("#syrt").scrollLeft()-6 });
+
+	</script>		
+
+	</head>
+<body  id="boda" background="../bckg4.gif" style="background-color: rgb(238, 255, 255);">
+<form id="form1">
+<img style="position:absolute;top:0vh;left:3vw;" id="lbag" src="../suretter/hab32.png"  
+onmousemove='$("#lbag").css("display","none"); $("#lcol").show(); $("#lcol").animate({left:"0vw",width:shl});
+$("#pcol").hide();$(this).hide();  $("#opener").css("display","block");  ' />
+ 
+<div id="lcol" rowspan="2" valign="top">
+<p align="center" style="color:maroon; font-family:Times New Roman; font-size:18px;">Программалаушылар фолклорынан...</p>
+<p><font size="3" color="maroon" face="Times New Roman">
+"Переводы как женщины: если верны, то некрасивы, а если красивы, то неверны."<br><br>
+Қазақшалағанда:<br>
+"Аудармалар (тәржімелер) қыздар сияқты: сенімді болса әдемі емес, әдемі шықса - сенімсіз."<br><p color=blue align=right>(Моисей Сафир) ..
+</font></p>
+<div class="demo" style="left:0px;" >
+<label onclick='$("#TS").css("display","inline-table");$(this).css("display","none");' 
+id="opener" >Ілияс өлені</label></div>
+<div >
+<p style="color:fuchsia; font-size:14px;">
+Ілияс Жансүгіровтың оқуға арнаған бір өлені.</p>
+<p style="font-size:18px;"><A href="VBA_7.html"  title="Бұл саған керек болар">Қазақ тіліне Макрос.</a></p>
+</div>
+</div>
+
+<img  style="position:absolute;top:0vh;left:93vw;" id="pbag" src="../suretter/eskertu32.png"  
+onmouseover=' $("#pcol").show();
+$("#pcol").css("left","101vw");  
+$("#pcol").animate({left:shr});
+$("#lcol").css("display","none");
+$("#pbag").css("display","none");' />
+
+
+	
+<div id="pcol" valign="top"
+ style="position:fixed;top:0;display:none;background-color:beige;z-index:99;" >
+ <br>
+		<div class="dropdown">
+	<a class="account" >
+	<span class="Tglgu">Тақырыпта жылжу</span>
+	</a>
+	<div class="submenu" style="display: none; ">
+	  <ul class="root">
+<li >
+      <a href=../index.html >Сайт басына</a>
+	    </li>
+	    <li >
+	      <a href="VBA_0.html">Негізгі ұғымдарға</a>
+	    </li>
+	   <li >
+	      <a href="VBA_1.html">Дерек типтеріне</a>
+	    </li>
+	    <li>
+	      <a href="VBA_2.html">Қарапайым типтерге</a>
+	    </li>
+	    <li>
+	      <a href="VBA_3.html">Күрделі типтерге</a>
+	    </li>
+		<li>
+	      <a href="VBA_4.html">Басқарушы структураларына</a>
+	    </li>
+		<li>
+	      <a href="VBA_6.html">Макротілде программалауға</a>
+	    </li>
+		<li>
+	   <a href="VBA_7.html">Қазақ мәтіні мен макростар туралы</a>
+	    </li>
+	<li>
+	      <a href="ForMACROS.html">Макростарға сілтемелер</a>
+	    </li>
+	</ul>
+	</div>
+	</div> <br> <br>	
+
+ <img src="../240ReclamProg.gif" />
+ 
+<div >
+<span style="text-align:left;color:blue;font-size:10px;font-family:Times New Roman;font-weight:bold;"><i>
+...Қазақ тілі – қазақтың ана тілі,<br> 
+Бірақ оған адам аз бас иетін. <br> 
+Қазақ тілі – қазақтың дара тілі, <br> 
+Кейбіреулер түсінбес қасиетін. <br> 
+Кейбіреулер өз тілін шұбарлайды, <br> 
+Орыс тілі сіңген ғой санамызға. <br> 
+Неге олар «тілім» деп қуанбайды, <br> 
+Шынымен-ақ басқа боп барамыз ба? ...<br></i></span>
+ Сұлтанмахмұт Торайғыров
+</div>
+<br><font size=3><A href="https://1drv.ms/u/c/5eb30f0563b61d6f/IQCPhFFvBvykSY1DU6-6jS6NASiownLd7UfvFbDvb_2HRok?e=EohaYn">Интернеті жоқ ауылдардың<br> мұғалімдеріне мына тестер<br> қолайлы келеді</a></font>
+</font>	</div>
+</div>
+
+
+
+
+<div id="QQQ" style="border:0px solid blue;top:3vh;display:block;z-index:0;position:absolute;left:0;width:99vw;height:80vh;" 
+ onmouseover='
+  $("#lcol").animate({left:("-"+shl),width:"0vw"});
+ $("#lbag").css("display","block"); 
+ $("#pcol").animate({left:"101vw"});
+ $("#pbag").css("display","block");
+ ' >
+
+<table class="glt"><tr  valign="top">
+<p align="center"><br>
+<font color="#0080A0" size=5><i>Деректердің типтері мен операциялары<b></i></font></p>
+<td class="abz" align="left" style="color:brown; align:center; font-size:14px; "><br><br>
+<br><p>VBA операцияларының қысқаша мінездемелері мен операторладың синтаксистерін төменде көрсетеміз.
+
+</p></td></tr>
+<tr><td class="abz"><p align="left"><font size="4" color="Gray"><i><b>
+<Center>Арифметикалық операциялар</center></font></b>
+<font size="3" color="#AA0044">
+Арифметикалық <u>операцияларға</u> сандық <u>мәндер</u> ұшырайды, нәтиже болып қайтадан сандық мәндер орын алады. Басқа типті мәндер арифметикалық
+операцияларға көнбейді- <u>қате</u> орын алады. <u>Операндтар</u> ретінде мәндермен қатар, айнымалылар, тұрақтылар және өрнектердің жүруі мүмкін.
+Арифметикалық <u>операторлар</u> келесі: + - / * \ ^ Mod.<br>
+Бірорынды операция болып дәрежелеу амалы саналады. Шын мағнасында бұл операция емес, бірақ BASIC тарапынан мұнымен қатар кейбір күрделі амалдар операция деп есептеледі,
+Санның таңбасын өзгертетін амал да (теріс санды оң қылу, оң санды теріске келтіру) бірорындық деп саналады. Операциялар арасында <u>приоритет</u>  (басымдық ) болады.
+Бірорындық операцияларын басымдығы ең жоғары, олардан соң екіорынды мынау операциялар - *,/, \, Mod, соңында +, - операциялары.<br>
+Операциялардың орындалу кезегін анық көрсету үшін, кодта дөңгелек жақшаларды пайдалану керек.
+ </font>	
+</td></tr>
+</p></td></tr></div>
+<div align="center">
+<p align="center">
+<font color="#0080A0" size=5><i><b>
+</i></font></p>
+<tr><td class="abz"><p align="left"><font size="4" color="Gray"><i><b>
+<Center>Логикалық операциялар</center></font></b><font size="3" color="#AA0044"><IL>
+Логикалық операцияларға тек логикалық мәндер көнеді. Ондай мәндер кейде бул мәндері деп аталады (ағылшын ғалымы Джордж Буль атынан). VBA логикалық операцияларды
+сандарменде өткізе алады, бірақ бұл шын мағнасында <u>бит</u>тік амалдар. Логикалық операторларының тізімі келесі: Not-логикалық терістеу, And- логикалық  "ЖӘНЕ",
+Or-логикалық "НЕМЕСЕ", Xor- шығарушы (қарсыластық) "НЕМЕСЕ", Imp- Импликация, Eqv-эквиваленттік. Логикалық мәндер: True мен  False.
+<UL type=circle>
+<li>Not-Бірорынды операция-терістеу. Мәнді қарама-қарсы өзгертеді. Шынды жалған, жалғанды шын қылады.
+<li>And-Бұл екіорынды операцияның нәтижесінде шындық шығады, егер екі операндтың мәндері бірдей шын болса.
+<li>Or- Екіорынды операция. Нәтижесінің шын болуына екі операндтың біреуінің шын болғаны жеткілікті.
+<li>Xor- Екіорынды операция. Екі операндтың мәндері бірдей болса нәтижесі жалған болады, ал екітүрлі болса  нәтижесін шын деп қайырады. 
+<li>Imp- Екіорынды операция.  Бұнда нәтиже операндтардың кезегімен байланысты. Егер бірінші операндтың мәні True болса, нәтижеге екінші операндтыі мәні шығады. Егер 
+бірінші операндтың мәні False болса - нәтиже тең болады True мәніне. 
+<li>Eqv- Екіорынды операция. Екі операндтың мәндері бірдей болса нәтижесі шын болады, ал екітүрлі болса  нәтижесін жалған деп қайырады. Яғни Xor-ға қарсы мән тудырады.
+</font>	</ul>
+</td></tr>
+<tr><td class="abz"><p align="left"><font size="4" color="Gray"><i><b>
+<Center>Салыстыру операциялары</center></font></b><font size="3" color="#AA0044"><IL>
+Бұл операциялар түрлі типті деректерді салыстыруға  арналған. Айнымалылар, тұрақтылар, өрнектер операндтары бола алады.<br>
+<, >, =, Is, Like деген операторлар бар. Алдыңғылары ісітері түсінікті. Is объектілерге қатынасты жұмыс жасайды - объекттердің сәйкестігін, немесе
+типке кіретінін тексереді. Like сандарды немесе жолдарды мәндері емес, байттық салыстыру арқылы тексереді.
+</td></tr>
+<tr><td class="abz"><p align="left"><font size="4" color="Gray"><i><b>
+<Center>Біріктіру операциялар</center></font></b><font size="3" color="#AA0044"><IL>
+Біріктіру операцияларына тек жолдар көнеді. Операторлары: & немесе +. Екеуінің мағнасы бір - жолдарды біріне бірін жалғастыру, жапсыру, ілу.
+</td></tr>
+<tr><td class="abz"><p align="left"><font size="4">
+<Center><A href="VBA_4.html">VBA-ның басқарушы структуралары</a></center></font>
+
+</td></tr>
+</font></p></div>
+</td>
+</table>
+</div>
+
+
+<div id="TS" 
+style="border:3px solid gold;position:fixed;z-index:999;display:none;opacity:1;
+overflow:auto;left:10vw;top:0px;background-color:lavender;"  
+onclick='$(this).css("display","none"); $("#opener").css("display","block"); ' title='Мені соғып жап'>
+<DIV id="rts" style="text-align:left;overflow:auto;padding:3vw;">
+<img src="ilias.jpg" />
+<span style="position:relative;font-size:22px;color:red;font-weight:normal;float left;display:float;" >
+&nbsp;&nbsp;&nbsp;Ілияс<br></span>
+<div style="font-size:16px;color:brown;font-weight:normal;">
+Бесікке бөлеп бөбегін,<br>                                                         
+Шөките қойып шүмегін, <br>
+Бауырсақ шайнап жегізген;<br> 
+Жая десем жал беріп,<br>
+Шекер десем бал беріп,<br>
+Аялап мама емізген <br>
+Аяулы анам аман бол!<br>
+Ұлықсат қыл, оқимын.<br>
+Оқығанда кім болам?<br>
+Жанарыңа нұр болам.<br>
+Ашамайлап тай байлап.<br>
+Тай терлетсем бай-байлап,<br>
+Азырақ ағат іс қылсам,<br>
+Әуліккен әкем айғайлап;<br>
+Қозыда ұйықтап қалғанда,<br>
+Ат баурына алғанда:<br>
+Айырған анам қой-қойлап.<br>
+Алапқа мені айдаушы ең,<br>
+Ұзақ күн өзің дойбы ойнап,<br>
+Жүре алман, әке, той-тойлап,<br>
+Әзірге, әке-ау, аман бол,<br>
+«Жол болсын» айт, оқимын.<br>
+Оқығанда кім болам?<br>
+Заманыма ұл болам.<br>
+Желегімен желпіген,<br>
+Жеңешетай-ау, жылама,<br>
+Тұлымшағы селтиген - <br>
+Қарындасым Нұрбала,<br>
+Балада сендей бола ма,<br>
+Сағынба, сәулем, келемін.<br>
+Айналып сені сүйемін,<br>
+Аман бол деші ағаңа...<br>
+Жеңешең, қарғам, қарайды,<br>
+Шашыңды шашпай тарайды.<br>
+Оқимын, кетем қалаға.<br>
+Оқығанда кім болам?<br>
+Дейсіңдер ме күн болам?<br>
+Мен сендерге тіл болам.<br>
+Қарта бұйрат, қос қолат,<br>
+Құмсағызды құмым-ай.<br>
+Тауым, сүттей суың-ай,<br>
+Сылдарлай тұр әзірше,<br>
+Ойланармын әлімше,<br>
+Заңы заңғар заманым,<br>
+Беті-қол саған жуғызбас;<br>
+Қояны қойдай ақ өзек,<br>
+Көгалы көлдей көк өзек - <br>
+Көбелек сенде қуғызбас;<br>
+Қой-серкеш, қолхат оқытып,<br>
+Қоралы қойды қоқитып,<br>
+Желілеп жылқы жиғызбас;<br>
+Есім кірді, есейдім,<br>
+Ендей алман еліме,<br>
+Бекер жүрмен белімде.<br>
+Батпағында ойнап күміс көл,<br>
+Балшығым түйе құйғызбас;<br>
+Қол-аяғым босанып,<br>
+Дәуірледі дәуірім,<br>
+Білімді қуа бет алмай,<br>
+Басыла алмас әуірім.<br>
+Алып ұшад көңілім,<br>
+Өзгеленді өмірім,<br>
+Жұлып ұшад жүрегім,<br>
+Телегейленді тілегім,<br>
+Тұнығында ойнатып,<br>
+Түбегім шыбық қиғызбас,<br>
+Аман бол, мекен, аттандым,<br>
+Аттанғанға шаттандьм.<br>
+Қабағыма қарамай,<br>
+Қалайша қала сыйғызбас.<br>
+Кұтгы қоныс қош-есен!<br>
+Ұмтылдым ерте, оқимын.<br>
+Оқығанда кім болам?<br>
+Күркіреп жауар күн болам.<br>
+Қараша аулым шошайған,<br>
+Көшесін қашан сол сайдан?<br>
+Жоқшылық пен жалқаулық<br>
+Кешірер ме екен сол сайтан?<br>
+Бекемге байлап белімді,<br>
+Айналам оңға осы айдан.<br>
+Тарыққан әлем табына<br>
+Қолымды қоса шошайтам.<br>
+Осы бетпен, ниетпен,<br>
+Ауылға әзір қош айтам.<br>
+Аман бол ауыл, оқимын.<br>
+Оқығанда кім болам?<br>
+Ауылыма ай, күн болам.<br>
+1925 </div>
+</DIV>
+</form>
+
+
+<div id="san" style="display: none;">
+        <!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+    (function (m, e, t, r, i, k, a) {
+        m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+        k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+    })
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(99545770, "init", {
+        clickmap: true,
+        trackLinks: true,
+        accurateTrackBounce: true
+    });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/99545770" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+ 
+        <!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+    (function (m, e, t, r, i, k, a) {
+        m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+        k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+    })
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(103496518, "init", {
+        clickmap: true,
+        trackLinks: true,
+        accurateTrackBounce: true
+    });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/103496518" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function (d, w, c) {
+        (w[c] = w[c] || []).push(function() {
+            try {
+                w.yaCounter10909876 = new Ya.Metrika({id:10909876, enableAll: true});
+            } catch(e) {}
+        });
+    
+        var n = d.getElementsByTagName("script")[0],
+            s = d.createElement("script"),
+            f = function () { n.parentNode.insertBefore(s, n); };
+        s.type = "text/javascript";
+        s.async = true;
+        s.src = (d.location.protocol == "https:" ? "https:" : "http:") + "//mc.yandex.ru/metrika/watch.js";
+
+        if (w.opera == "[object Opera]") {
+            d.addEventListener("DOMContentLoaded", f);
+        } else { f(); }
+    })(document, window, "yandex_metrika_callbacks");
+</script>
+<noscript><div><img src="//mc.yandex.ru/watch/10909876" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function (d, w, c) {
+        (w[c] = w[c] || []).push(function() {
+            try {
+                w.yaCounter21623668 = new Ya.Metrika({id:21623668,
+                    clickmap:true,
+                    trackLinks:true,
+                    accurateTrackBounce:true});
+            } catch(e) { }
+        });
+
+        var n = d.getElementsByTagName("script")[0],
+            s = d.createElement("script"),
+            f = function () { n.parentNode.insertBefore(s, n); };
+        s.type = "text/javascript";
+        s.async = true;
+        s.src = (d.location.protocol == "https:" ? "https:" : "http:") + "//mc.yandex.ru/metrika/watch.js";
+
+        if (w.opera == "[object Opera]") {
+            d.addEventListener("DOMContentLoaded", f, false);
+        } else { f(); }
+    })(document, window, "yandex_metrika_callbacks");
+</script>
+<noscript><div><img src="//mc.yandex.ru/watch/21623668" style="position:absolute; left:-9999px;" alt="" />
+</div></noscript>
+<!-- /Yandex.Metrika counter -->
+ </div>
+
+
+</body>
+</html>
+

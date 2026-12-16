@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html>
+<head>
+ 	<title>VBA macros-тары. Қысқаша мәлімет, Word, Excel қондырғылары</title>
+	<meta  charset="Utf-8" />    
+<meta name=keywords content="Макростар,VBA, Word, Excel, программирование">
+ <meta name="description" content="VBAда деректерді жадыда орналастыру туралы баяндама">
+ <meta name="yandex-verification" content="b6342b656746330a" /> 
+ <meta name="google-site-verification" content="5hjGpOn2Z0sJOXHTZkZTbKN5ZCpV0RJNbbpj9yLz1CY" />
+   <meta name="viewport" content="initial-scale=1.0;
+    minimum-scale=1.0;
+    width=device-width,
+    height=device-height,
+    user-scalable=yes" /> 
+	
+		
+<LINK href="vba.css" type=text/css rel=stylesheet>	
+<link rel="canonical" href="https://a2asai.free.je/VBA/VBA_7.html" />
+
+	<script src="../Scripts/jquery.min.js"></script>	
+	<script src="../forSMT/jquery.ui.widget.js"></script>
+	
+  <style  type="text/css">
+#boda{
+ height:100%;
+ position:absolute;
+ border:0px solid red;
+ overflow:scroll;
+ }
+.glt{width:97vw;
+height:90vh;
+border:1px solid purple;
+border-collapse:collapse;
+overflow:auto;
+position:absolute;
+top:3vh;
+ overflow:scroll;
+} 
+.uia{border: 1px solid brown;
+border-collapse:collapse; 
+color:brown; 
+align:center; 
+font-size:14px;
+ }
+ .abz{
+border:1px solid green;}
+a{color:green;}
+a:hover{color:red;
+}
+#lcol{
+position:fixed;
+top:0;
+ height:100%;
+background-color:beige;
+z-index:99;
+width:0vw;
+padding:10px;
+display:none;
+cursor:hover;
+opacity:1;
+}
+#pcol{
+position:fixed;
+
+padding:10px;
+overflow:auto;
+vertical-align:top;
+text-align:left;
+display:none;
+top:0vh;
+ height:100%;
+left:40vw;
+width:80vw;
+z-index:99;
+border:1px solid brown;
+background-color:beige;
+opacity:1;
+}
+
+#opener{
+border:2px double blue;
+text-align:center;
+display:none;
+background-color:khaki;
+}
+</style>
+
+	<script>
+$.fx.speeds._default = 0;
+
+	</script>
+
+<script type="text/javascript" >
+$(document).ready(function()
+{
+$(".submenu").mousemove(function(){$(".submenu").show();})
+$(".submenu").mouseout(function(){$(".submenu").hide();})
+$(".account").mouseover(function(){$(".submenu").show();})
+$(".account").mouseout(function(){$(".submenu").hide();});
+
+//Mouseup textarea false
+$(".submenu").mouseup(function()
+{
+return false
+});
+$(".account").mouseup(function()
+{
+return false
+});
+//Textarea without editing.
+$(document).mouseup(function()
+{
+//$(".submenu").hide();
+$(".account").attr('id', '');
+});
+});
+	</script>		
+	
+<script type="text/javascript" >
+var shl,shr;
+$(document).ready(function()
+{
+shl=((screen.width<420)?60:25) +"vw";
+shr=((screen.width<420)?34:80)+"vw";
+
+$("#lcol").css("height",$(".glt").height());
+$("#pcol").css("height",$(".glt").height());
+
+ $("#TS").css("top",$(".glt").css("top")); 
+ 
+$("#TS").css("height",((screen.width>420)?92.8:60)+"vh");
+$("#rts").css("height",((screen.width>420)?92.3:59)+"vh");
+
+$("#TS").css("width",((screen.width>420)?26:80)+"vw");
+$("#rts").css("width",((screen.width>420)?26:80)+"vw");
+
+$("#TS").css("left",((screen.width>420)?32:10)+"vw");
+
+$("#pcol").css("width",((screen.width>420)?20:60)+"vw");
+$("#QQQ").css("width",screen.width-100);
+$("#boda").css("width",screen.width-100);
+});
+	//    $("#syrt").stop().animate({ scrollLeft: $('#der'+par).offset().left - $("#syrt").offset().left + $("#syrt").scrollLeft()-6 });
+
+	</script>		
+
+	</head>
+<body  id="boda" background="../bckg4.gif" style="background-color: rgb(238, 255, 255);">
+<form id="form1">
+<img style="position:absolute;top:0vh;left:3vw;" id="lbag" src="../suretter/hab32.png" 
+onmousemove='$("#lbag").css("display","none"); $("#lcol").show(); $("#lcol").animate({left:"0vw",width:shl});
+$("#pcol").hide();$(this).hide();  $("#opener").css("display","block");  ' />
+ 
+<div id="lcol" rowspan="2" valign="top">
+
+<p style="text-align:center; font-size:18px;color:maroon; font-family:Times New Roman;">Программалаушылар фолклорынан...</p>
+<p style="font-size:16px; color:maroon; font-family:Times New Roman;">"На пустом диске можно искать вечно."<br><br>
+Қазақшалағанда:<br>"Бос қауашақта мәнгі іздеуге болады."<br></p><p color=blue align=right size=14px>Закон Мерфи.</p>
+
+<div class="demo" style="left:0px;" >
+<label onclick='$("#TS").css("display","inline-table");$(this).css("display","none");' 
+id="opener" >Реттеулер нәтижелері</label></div>
+<div >
+
+<p style="color:fuchsia; font-size:14px;">
+Мына суретті қарап ал!<br> Бір көргеннен түсінесіз, жөні қайда екенін.</p>
+</div>
+
+
+</div>
+
+
+<img  id="pbag" style="position:absolute;top:0vh;left:93vw;" src="../suretter/eskertu32.png"  
+onmouseover=' $("#pcol").show();
+$("#pcol").css("left","101vw");  
+$("#pcol").animate({left:shr});
+$("#lcol").css("display","none");
+$("#pbag").css("display","none");$(this).hide();' />
+
+
+	
+<div id="pcol" valign="top"
+ style="position:fixed;top:0;display:none;background-color:beige;z-index:99;" >
+ <br>
+		<div class="dropdown">
+	<a class="account" >
+	<span class="Tglgu">Тақырыпта жылжу</span>
+	</a>
+	<div class="submenu" style="display: none; ">
+	  <ul class="root">
+<li >
+      <a href=../index.html >Сайт басына</a>
+	    </li>
+	    <li >
+	      <a href="VBA_0.html">Негізгі ұғымдарға</a>
+	    </li>
+	   <li >
+	      <a href="VBA_1.html">Дерек типтеріне</a>
+	    </li>
+	    <li>
+	      <a href="VBA_2.html">Қарапайым типтерге</a>
+	    </li>
+	    <li>
+	      <a href="VBA_3.html">Күрделі типтерге</a>
+	    </li>
+		<li>
+	      <a href="VBA_4.html">Басқарушы структураларына</a>
+	    </li>
+		<li>
+	      <a href="VBA_6.html">Макротілде программалауға</a>
+	    </li>
+		<li>
+	      <a href="ForMACROS.html">Макростарға сілтемелер</a>
+	    </li>
+	</ul>
+	</div>
+	</div> <br> <br>	
+
+ <img src="../240ReclamProg.gif" />
+ 
+<div >
+<span style="text-align:left;color:blue;font-size:10px;font-family:Times New Roman;font-weight:bold;"><i>
+...Қазақ тілі – қазақтың ана тілі,<br> 
+Бірақ оған адам аз бас иетін. <br> 
+Қазақ тілі – қазақтың дара тілі, <br> 
+Кейбіреулер түсінбес қасиетін. <br> 
+Кейбіреулер өз тілін шұбарлайды, <br> 
+Орыс тілі сіңген ғой санамызға. <br> 
+Неге олар «тілім» деп қуанбайды, <br> 
+Шынымен-ақ басқа боп барамыз ба? ...<br></i></span>
+ Сұлтанмахмұт Торайғыров
+</div>
+<br><font size=3><A href="https://1drv.ms/u/c/5eb30f0563b61d6f/IQCPhFFvBvykSY1DU6-6jS6NASiownLd7UfvFbDvb_2HRok?e=EohaYn">Интернеті жоқ ауылдардың<br> мұғалімдеріне мына тестерлер<br> қолайлы келеді</a></font>
+</font>	</div>
+</div>
+
+
+
+
+<div id="QQQ" style="border:0px solid red;top:3vh;display:block;z-index:0;
+left:0;width:98vw;height:100%;" 
+ onmouseover='
+  $("#lcol").animate({left:("-"+shl),width:"0vw"});
+ $("#lbag").css("display","block"); 
+ $("#pcol").animate({left:"101vw"});
+ $("#pbag").css("display","block"); ' >
+
+<table class="glt"  table-layout=fixed><tr  valign="top">
+<td class="uia" align="left" style="color:brown; font-size:16px; ">
+<p style="text-align:center; color:#0080A0; font-size:20px; font-style:italic;">Макростар туралы ақпарат</p>
+
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Excel, Word-тағы, және де көптеген басқа программаларда қазақ әріптерімен терілген мәтіндерді реттеп байқағанда, көргеніміз,
+кейбір әріптер әліппедегі өз орындарына түспейді. Оның себептері белгілі: біріншісі - үкімет басындағылардың қазақ тіліне немғұрайлы көзқарасында, екіншісі - көп жағдайда
+Windows пен MS Office програмаларын дұрыс қазақша орнатпауында. Драйверлерді орынды қоспауында.
+Әзірше бұл үлкен мәселе шешілгенше, қарапайым пайдаланушылар әртүрлі амалдарды қолға алып, маңдай терін төгіп, жүйкелерін мүжіп ізденіп жүргені.
+Қазіргі күнде, кеңселік программаларға әйтеуір "протез" қойып жағдайды жеңілдеткен. Шүкір. Енді ЖИ дегенді менгереміз. Бізде, күшімізге қарай үлес қосуға тырыстық:
+шамамыз, қарасақ, кішік көмекші құралдарды ұсынуға жетіп тұр екен. Олар:
+<br>&emsp;&emsp;1)Excel-ге арналған қоспа (Add-Ins, надстройка, қондырғылар)<A href="Ataular.xlam"> Ataular.xlam</a>. Шала корғаныста.  
+<br>&emsp;&emsp;2)Word-қа арналған қоспа (Add-Ins, надстройка, қондырғылар)<A href=" A2ASortW.dotm"> A2ASortW.dotm</a>. Шала корғаныста. 
+<br/>&emsp;Бұл екі шаблонда, бір жағынан, көмекші құрал, екінші жағынан VBA macros-тарын көрсету, қабілеттерімен таныстыруға арналған.
+Жетілген, кеңселік программаларды терең ұққан, шамалы ынтасы бар жастар VBA-ны игеріп кетеді (макрос құрастыра алады) <br/>
+&emsp;Ал, .xlam қоспа (надстройка,қондырғылар, Add-Ins) файлын сақтауға ең дұрыс болып табылатын жер, ол стандартты сіздің Windows профилеңіздің AddIns папкасы, немесе сенімді
+торлық папка (көп пайдаланушылар болса).<br>&emsp;Сонымен, әр компьютер пайдаланушысының өзінің жеке оқшауланған автоматты түрде мазмұны қосылатын папкасы бар. 
+Оған жетер жол:<span style="font-size:16px;color:black;"> C:<wbr>
+\Users(Пайдаланушылар, пользователи)<wbr>\ПАЙДАЛАНУШЫ_АТЫ<wbr>\AppData\Roaming<wbr>\Microsoft\Excel\XlStart\   </span>
+&emsp;Макростар Word-та тұрақты және тиянақты жұмыс істеуі үшін,  әр кезкелген құжаттан міндетті түрде жету үшін .dotm файлын арнайы системалық аутожүктеуші (Startup) папкасына 
+ орналастырған жөн. 
+ Бұл папкадағы барлық файлдар аутоматты түрде жүктеліп іске қосылады. Оған апарар сілтеме (жол) келесі:<span style="font-size:16px;color:black;"> C:<wbr>
+\Users(Пайдаланушылар,пользователи)<wbr>\ПАЙДАЛАНУШЫ_АТЫ\AppData<wbr>\Roaming\Microsoft<wbr>\Word\STARTUP\   </span> </p>
+</td></tr>
+<tr><td class="uia"><p align="left" style="color:brown; font-size:16px; ">
+<Center> Қондырғылар туралы қысқаша мәлімет</center></font></p>
+<p> &emsp;Ұсынып отырған A2ASortW.dotm шаблон-пішім құжаттардағы кестелерді-жазбаларды реттеуге арналған. Лентада қондырғының мәзірі арқылы жұмысты жүргізесіз.
+Алдын ала мысалдап берген құжаттарды ащыңыз. Солармен машықтанып реттеу, іріктеу амалдарын үйреніңіз. Қарапайым амалдар болсада, жұмыста өте жиі кездесетін, маңызды, қомақты уақыт алатын амалдар. 
+Excel-дегі  Ataular.xlam қоспасы да жұмыста өз орынын табады деп сенеміз. Тек, машықтанып, мән-мағынасын ұғу керек.
+<br/>&emsp; Мысал файлдардың атаулары: <A href="AlimSort_Demo.docm">AlimSort_Demo.docm</a>  және <A href="KzMacros.xlsm">KzMacros.xlsm</a>. Сайттан жеке-жеке алуға болады, немесе  <A href="Macros_tar.zip">архивтен</a> барлығын.
+<br>&emsp;<span style="color:navy">Ескерту: қондырғылар кез келген құжатқа (файлға) қосылады!</span></p>
+</td></tr>
+<tr>
+<td class="uia">
+ <p style="color:SaddleBrown; font-size:16px;">&emsp;Наши предложения могут пригодиться и русскоязычным работникам и ученикам.</p>
+</td></tr>
+</td></tr>
+
+</table>
+</div>
+
+<div id="TS" 
+style="border:3px solid gold;position:fixed;z-index:999;display:none;opacity:1;
+overflow:auto;left:10vw;top:0px;background-color:lavender;"  
+onclick='$(this).css("display","none"); $("#opener").css("display","block"); 'title='Реттеулерді салыстыру'>
+<DIV id="rts" style="text-align:center;overflow:nowrap;padding:0.1vw;vertical-align:middle;">
+<img src=alphabeT2.bmp style="height:100%" /></div>
+</DIV>
+</form>
+
+
+<div id="san" style="display: none;">
+        <!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+    (function (m, e, t, r, i, k, a) {
+        m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+        k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+    })
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(99545770, "init", {
+        clickmap: true,
+        trackLinks: true,
+        accurateTrackBounce: true
+    });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/99545770" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+ 
+        <!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+    (function (m, e, t, r, i, k, a) {
+        m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+        k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+    })
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(103496518, "init", {
+        clickmap: true,
+        trackLinks: true,
+        accurateTrackBounce: true
+    });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/103496518" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function (d, w, c) {
+        (w[c] = w[c] || []).push(function() {
+            try {
+                w.yaCounter10909876 = new Ya.Metrika({id:10909876, enableAll: true});
+            } catch(e) {}
+        });
+    
+        var n = d.getElementsByTagName("script")[0],
+            s = d.createElement("script"),
+            f = function () { n.parentNode.insertBefore(s, n); };
+        s.type = "text/javascript";
+        s.async = true;
+        s.src = (d.location.protocol == "https:" ? "https:" : "http:") + "//mc.yandex.ru/metrika/watch.js";
+
+        if (w.opera == "[object Opera]") {
+            d.addEventListener("DOMContentLoaded", f);
+        } else { f(); }
+    })(document, window, "yandex_metrika_callbacks");
+</script>
+<noscript><div><img src="//mc.yandex.ru/watch/10909876" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function (d, w, c) {
+        (w[c] = w[c] || []).push(function() {
+            try {
+                w.yaCounter21623668 = new Ya.Metrika({id:21623668,
+                    clickmap:true,
+                    trackLinks:true,
+                    accurateTrackBounce:true});
+            } catch(e) { }
+        });
+
+        var n = d.getElementsByTagName("script")[0],
+            s = d.createElement("script"),
+            f = function () { n.parentNode.insertBefore(s, n); };
+        s.type = "text/javascript";
+        s.async = true;
+        s.src = (d.location.protocol == "https:" ? "https:" : "http:") + "//mc.yandex.ru/metrika/watch.js";
+
+        if (w.opera == "[object Opera]") {
+            d.addEventListener("DOMContentLoaded", f, false);
+        } else { f(); }
+    })(document, window, "yandex_metrika_callbacks");
+</script>
+<noscript><div><img src="//mc.yandex.ru/watch/21623668" style="position:absolute; left:-9999px;" alt="" />
+</div></noscript>
+<!-- /Yandex.Metrika counter -->
+ </div>
+
+
+</body>
+</html>
+

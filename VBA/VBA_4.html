@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html>
+<head>
+ 	<title>4-VBAда деректерді өндеу ұғымдары</title>
+	<meta name="keywords" content="VBA,басқарушы структуралар,белгі арқылы өту,шарт бойнша тармақтау,циклдер,процедура,функция">
+ <meta name="description" content="VBAда деректерді өндеу амалдары туралы білім">
+ <meta charset="Utf-8" />    
+ <meta name="yandex-verification" content="b6342b656746330a" /> 
+ <meta name="google-site-verification" content="5hjGpOn2Z0sJOXHTZkZTbKN5ZCpV0RJNbbpj9yLz1CY" />
+   <meta name="viewport" content="initial-scale=1.0;
+    minimum-scale=1.0;
+    width=device-width,
+    height=device-height,
+    user-scalable=yes" /> 
+	
+	
+<LINK href="vba.css" type=text/css rel=stylesheet>	
+<link rel="canonical" href="https://a2asai.free.je/VBA/VBA_4.html" />
+
+
+	<script src="../Scripts/jquery.min.js"></script>	
+	<script src="../forSMT/jquery.ui.widget.js"></script>
+  <style  type="text/css">
+#boda{
+width:98vw;
+ height:100%;
+ position:absolute;
+ border:0px solid red;
+ overflow:scroll;
+ }
+.glt{width:97vw;
+height:90vh;
+border:1px solid cyan;
+border-collapse:collapse;
+overflow:auto;
+position:absolute;
+top:3vh;
+ overflow:scroll;
+} 
+
+#lcol{
+position:fixed;
+top:0;
+ height:100%;
+background-color:beige;
+z-index:99;
+width:0vw;
+padding:10px;
+display:none;
+cursor:hover;
+opacity:1;
+}
+#pcol{
+position:fixed;
+
+padding:10px;
+overflow:auto;
+vertical-align:top;
+text-align:left;
+display:none;
+top:0vh;
+ height:100%;
+left:40vw;
+width:80vw;
+z-index:99;
+border:1px solid brown;
+background-color:beige;
+opacity:1;
+}
+.abz{
+border:1px solid green;}
+a{color:green;}
+a:hover{color:red;
+}
+#opener{
+border:2px double blue;
+text-align:center;
+display:none;
+background-color:tan;
+}
+</style>
+
+
+<script type="text/javascript" >
+$.fx.speeds._default = 0;
+$(document).ready(function()
+{
+$(".submenu").mousemove(function(){$(".submenu").show();})
+$(".submenu").mouseout(function(){$(".submenu").hide();})
+$(".account").mouseover(function(){$(".submenu").show();})
+$(".account").mouseout(function(){$(".submenu").hide();});
+
+//Mouseup textarea false
+$(".submenu").mouseup(function()
+{
+return false
+});
+$(".account").mouseup(function()
+{
+return false
+});
+//Textarea without editing.
+$(document).mouseup(function()
+{
+//$(".submenu").hide();
+$(".account").attr('id', '');
+});
+});
+	</script>		
+	
+<script type="text/javascript" >
+var shl,shr,mshl;
+$(document).ready(function()
+{
+
+$("#lcol").css("height",$(".glt").height());
+$("#pcol").css("height",$(".glt").height());
+
+ $("#TS").css("top",$(".glt").css("top")); 
+ 
+//$("#TS").css("height",((screen.width>420)?26:10)+"vh");
+$("#text1").css("height",((screen.width>420)?25:20)+"vh");
+
+$("#TS").css("width",((screen.width>420)?40:90)+"vw");
+$("#text1").css("width",((screen.width>420)?40:90)+"vw");
+
+$("#TS").css("left",((screen.width>420)?30:1)+"vw");
+
+shl=((screen.width<420)?60:25) +"vw";
+mshl=((screen.width<420)?-60:-25) +"vw";
+shr=((screen.width<420)?22:66)+"vw";
+
+});
+	//    $("#syrt").stop().animate({ scrollLeft: $('#der'+par).offset().left - $("#syrt").offset().left + $("#syrt").scrollLeft()-6 });
+
+	</script>		
+
+	</head>
+<body  id="boda" background="../bckg4.gif" style="background-color: rgb(238, 255, 255);">
+<form id="form1">
+<img style="position:absolute;top:0vh;left:3vw;" id="lbag" src="../suretter/hab32.png"  
+onmousemove='$("#lbag").css("display","none");$("#lcol").show(); $("#lcol").animate({left:"0vw",width:shl});
+$("#pcol").hide();$(this).hide();  $("#opener").css("display","block");  ' />
+ 
+<div id="lcol" rowspan="2" valign="top">
+<p align="center" style="color:maroon; font-family:Times New Roman; font-size:18px;">Программалаушылар фолклорынан...</p>
+<p><font size="3" color="maroon" face="Times New Roman">
+"Не существует фактов, есть лишь их интерпретация."<br><br>
+Қазақшалағанда:<br>
+"Фактілер болмайды, тек олардың байымдаулары орын алады."<br><p color=blue align=right> (Ф. Ницше) .
+</font></p>
+<div class="demo" style="left:0px;" >
+<label onclick='$("#TS").css("display","inline-table");$(this).css("display","none");' 
+id="opener" >Майқы би өлені</label></div>
+<div >
+<p style="color:fuchsia; font-size:16px;">
+Майқы би сөздерінен.</p><p style="font-size:18px;"><A href="VBA_7.html"  title="Бұл саған керек болар">Қазақ тіліне Макрос.</a></p>
+</div>
+</div>
+
+
+<img  style="position:absolute;top:0vh;left:91vw;" id="pbag" src="../suretter/eskertu30.png"  
+onmouseover=' $("#pcol").show();
+$("#pcol").css("left","101vw");  
+$("#pcol").animate({left:shr});
+$("#lcol").css("display","none");
+$("#pbag").css("display","none");$(this).hide();' />
+
+
+	
+<div id="pcol" valign="top"
+ style="position:fixed;top:0;display:none;background-color:beige;z-index:99;" >
+ <br>
+		<div class="dropdown">
+	<a class="account" >
+	<span class="Tglgu">Тақырыпта жылжу</span>
+	</a>
+	<div class="submenu" style="display: none; ">
+	  <ul class="root">
+<li >
+      <a href=../index.html >Сайт басына</a>
+	    </li>
+	    <li >
+	      <a href="VBA_0.html">Негізгі ұғымдарға</a>
+	    </li>
+	   <li >
+	      <a href="VBA_1.html">Дерек типтеріне</a>
+	    </li>
+	    <li>
+	      <a href="VBA_2.html">Қарапайым типтерге</a>
+	    </li>
+	    <li>
+	      <a href="VBA_3.html">Күрделі типтерге</a>
+	    </li>
+		<li>
+	      <a href="VBA_4.html">Басқарушы структураларына</a>
+	    </li>
+		<li>
+	      <a href="VBA_6.html">Макротілде программалауға</a>
+	    </li>
+		<li>
+		<a href="VBA_7.html">Қазақ мәтіні мен макростар туралы</a>
+	    </li>
+	<li>
+	      <a href="ForMACROS.html">Макростарға сілтемелер</a>
+	    </li>
+	</ul>
+	</div>
+	</div> <br> <br>	
+
+ <img src="../240ReclamProg.gif" />
+ 
+<div >
+<span style="text-align:left;color:blue;font-size:14px;font-family:Times New Roman;font-weight:bold;"><i>
+...Қазақ тілі – қазақтың ана тілі,<br> 
+Бірақ оған адам аз бас иетін. <br> 
+Қазақ тілі – қазақтың дара тілі, <br> 
+Кейбіреулер түсінбес қасиетін. <br> 
+Кейбіреулер өз тілін шұбарлайды, <br> 
+Орыс тілі сіңген ғой санамызға. <br> 
+Неге олар «тілім» деп қуанбайды, <br> 
+Шынымен-ақ басқа боп барамыз ба? ...<br></i></span>
+ Сұлтанмахмұт Торайғыров
+</div>
+<br><font size=3><A href="https://1drv.ms/u/c/5eb30f0563b61d6f/IQCPhFFvBvykSY1DU6-6jS6NASiownLd7UfvFbDvb_2HRok?e=EohaYn">Интернеті жоқ ауылдардың<br> мұғалімдеріне мына тестер<br> қолайлы келеді</a></font>
+	</div>
+</div>
+
+
+
+
+<div id="QQQ" style="border:0px solid blue;top:3vh;display:block;z-index:0;
+position:absolute;left:0;width:99vw;height:80vh;" 
+ onmouseover='
+  $("#lcol").animate({left:("-"+shl),width:"0vw"});
+ $("#lbag").css("display","block"); 
+ $("#pcol").animate({left:"101vw"});
+ $("#pbag").css("display","block");
+ ' >
+
+<table class="glt"><tr  valign="top">
+<p align="center"><br>
+<font color="#0080A0" size=4><i>VBA-ның басқарушы структуралары<b>
+</i></font></p>
+<td class="abz" align="left" style="color:brown; align:center; font-size:16px; ">
+<br><br><p>Программаның орындалу үрдісін басқару үшін VBA тілінде көп деген түрлі структкралары бар. Олар арқылы шарт бойынша программаның ағу барысын айырлауға 
+(тармақтауға), бірнеше баламадан таңдау жасауды, түрлі қайталануды (циклды) және де ішкі программаларды шақырып қайта кері оралуды ұйымдастыруға болады. 
+Тілдің негізгі конструкцияялары болып табылатын процедуралары мен функцияларын басқарушы структуралары қатарына жатқызуға болады. Бүл қатарға, кең қолдануға 
+ұсынбасақта, әйгілі белгі арқылы өту амалын да қосуға орынды.
+</p></td></tr>
+<tr><td class="abz"><p align="left"><font size="4" color="Gray"><i><b>
+<Center>Белгі арқылы өту</center></font></b><font size="3" color="#AA0044">
+ Бұл оператордың бірнеше түрі бар.<IL><li><i class=vydel>GoTo белгі;</i>
+'белгі' деген барар жердегі белгінің атауы. Басқару (орындалу кезегі) шартсыз (міндетті) түрде белгісі бар операторға ауысады.<br>
+<li><i class=vydel>GoSub ... Return.</i> Синтасисі<i class=vydel><br>GoSub</i>  белгі1<br>
+...<br> белгі1<br>...<br><i class=vydel>Return</i><br></li>Оператордың бұл түрі белгі мен Return операторының арасындағы кодты ішкі программа подпрограмма ретінде қолдануға мүмкіндік береді.
+ Return операторы кездескен соң басқару GoSub операторынаң кейнгі оператор алады. <li></i class=vydel>On</i> өрнек <i class=vydel>GoTo</i> белгі1 , белгі2...</li><br> Өрнек 255-тен аспайтын сан мәнін туындау керек. Басқару мәнге
+сәйкес белгіге ауысады.<br> <li><i class=vydel>On</i> өрнек <i class=vydel>GoSub</i> белгі, белгі ... </li><br> Бұл оператор басқаруды өрнектің мәніне сәйкес подпрограммаға ауыстырады.</Il>
+&nbsp;&nbsp;&nbsp;&nbsp; Шындыққа келгенде белгіге өту
+операторлары программаның схемасын шырмайлап, түсініксіз қылады. Оларды қолдануды шектеген немесе мүлде қолданбаған  жөн.
+</td></tr>
+<tr><td class="abz"><p align="left"><font size="4" color="Gray"><i><b>
+<Center>Шарт бойнша тармақтау</center></font></b><font size="3" color="#AA0044"><IL>
+<li><i class=vydel>If</i> Шарт..<i class=vydel>Then</i><br>Операторлар тобы<br><i class=vydel>[Else</i><br> Операторлар тобы<i class=vydel>] <br>Enf If</i></li><br>Бұл оператор есептеу процесін екі жолдың біреуіне түсіреді. Шарт ретінде өрнек қолданылады. Ол өрнектің мәні логикалық болуы керек.
+Операторлар тобына кез-келген операторлар кіре алады. Тік жақша ішіндегі конструкциялар жоқ болуы да мүмкін. Ағылшын әріптерімен көрсетілген жазулардың конструкцияда болуы - міндет.
+<li><i class=vydel>If</i>  Шарт  <i class=vydel>Then</i><br>Операторлар тобы<br><i class=vydel>[ElseIf</i> Шарт <i class=vydel>Then</i><br> Операторлар тобы]<br><i class=vydel>[Else</i><br> Операторлар тобы<i class=vydel>]<br>End If</i></li><br>Мына оператор `ElseIf шарт` арқылы бірнеше жолдың ішінен керек тармақты тауп оған есеп процесін жолдайды.
+<li><i class=vydel>Select Case</i> Талданатын өрнек<br><i class=vydel>Case</i>  Мәндер тізімі<br> Операторлар тобы<br><i class=vydel>Case</i> Мәндер тізімі<br> Операторлар тобы<br><i class=vydel>[Case Else</i> <br>Операторлар тобы<i class=vydel>]<br>End Select</i></li>
+<br>Осы оператор тармақтауды, яғни үрдістің бағытын өзгертеді, өрнектің мәніне қарап. Өрнектің мәні қай тізімге кіреді, соған сәйкес операторлар орындалып кетеді. Оларды орындап болғасын, End Select-тен кейінгі оператор басқаруды өзіне алады.
+Егер еш тізімге табылған мән кірмесе, қате пайда болады.Сол себептен Case Else операторын қосқан өте орынды. Тізімді көрсетерде салыстыру таңбаларын ұрықсат бар (>,<,<>,<=,>=).
+</il>
+</td></tr>
+<tr><td class="abz"><p align="left"><font size="4" color="Gray"><i><b>
+<Center>Циклдер</center></font></b><font size="3" color="#AA0044">
+<IL>
+<li><i class=vydel>While</i>  Шарт<br>Операторлар тобы<br><i class=vydel>Wend</i><br>Шарт өрнегі логикалық мәнді туындауы кажет.Операторлар тобы мән шындықты белгілегенше орындалады. Егер циклға
+енерде өрнек мәні жалған болса операторлар тобы мүлде орындалмайды. Операторды сирек қолдану керек.
+<li><i class=vydel>Do While/Until</i>   Шарт <br>Операторлар тобы  <br><i class=vydel>Loop</i><br>
+<li><i class=vydel>Do</i> <br> Операторлар тобы <br><i class=vydel>Loop  While/Until</i>  Шарт<br>Алдынғы екі операторда ортадағы операторлар тобы орындалады
+While жағдайында шарт шын болып тұрса, ал Until жағдайында - шын болғанша. Шарт тексеруді оператордың басына немесе соңына орналастыруға болады.
+<li><i class=vydel>For</i> Цикл санағышы <i class=vydel>=</i>бастапқы мән <i class=vydel>To</i> сонғы мән <i class=vydel>[</i> қадам мәні<i class=vydel>]</i><br>Операторлар тобы  <br><i class=vydel>Next</i><br>
+Кең қолданылатын цикл операторының түрі. Оперторлар тобы  цикл айнымалысы (санағышы) бастапқы мәннен соңғыға жеткенше оралып орындалады. Айнымалы мәні <u>қадамға</u> өзгеріп отырады. Егер бұл шама түсіп қалса қадам бір деп саналады.
+<li><i class=vydel>For Each</i> объектАатауы <i class=vydel>In</i> коллекцияАты<br>Операторлар тобы  <br><i class=vydel>Next</i><br>Оператор белгілі коллекцияға кіретін барлық объекттерді қарап, олармен түрлі амалдарды орындауға арналған.
+Көпшіліктің (коллекцияАты)  мүшесінің методтары мен қасиеттеріне объектАтауы арқылы жетуге иболады.
+</il>
+</td></tr>
+<tr><td class="abz"><p align="left"><font size="4" color="Gray"><i><b>
+<Center>Процедуралар (Макростар)</center></font></b><font size="3" color="#AA0044">
+<IL>
+Синтаксисі:<br><i class=vydel>[Private/Public][Static]<br> Sub (</i>[Параметрлердің тізімі]<i class=vydel>)</i><br>Операторлар тобы<br><i class=vydel>End Sub</i>
+<br>Егер <i class=vydel>Public</i> мінездемесі болса бұл процедураға жоба ортасының қай жерінен болсада жетуге болады. 
+<i class=vydel>Private</i> болса, жету орынды тек модул ортасында.<i class=vydel>  Static -</i>процедураның айнымалылары тұрақты дегенді білдіреді(шақырылған сайын мәндерін өшірмейді). 
+<br>Параметрлерді тапсыру синтаксисі:<br><i class=vydel>[Optional][ByVal/ByRef]</i>   Айнымалы атауы  <i class=vydel>As</i> Типы<i class=vydel>[=</i> Мәні <i class=vydel>] </i><br>Айнымалының типын көрсету өте маңызды іс. Міндетті түрде
+көрсетілмейтін параметрдің алғашқы мәнін көрсету керек. Егер ол айнымалы тізімнен түсіп қалса, интерпретатор өзі алғашғы мәнді айнымалыға меншіктей қояды. Параметрдің
+міндетті емес екенін <i class=vydel>Optional</i> кілттік сөзі танытады. Ал, <i class=vydel> ByRef, ByVal </i>кілттік сөздері параметрдің не мәні, не сілтемесі арқылы тапсырылатынын көрсетеді. Бұл екі айырмашылықты мұқият түсініп алу қажет, айтпесе күтпеген нәтижелерге тап болуыңыз мүмкін.
+Процедураны шақырғанда атын жазу керек, сол жағынан дөңгелек жақша ішінде, бар болса, параметрлердің тізімін орналастыру қажет. Кей кезде процедураның атауының алдына <i class=vydel>Call</i>
+сөзін қоса аласыз. Үндемеу принципы бойнша параметр сілтемесі арқылы тапсырылады.
+</td></tr>
+<tr><td class="abz"><p align="left"><font size="4" color="Gray"><i><b>
+<Center>Функциялар</center></font></b><font size="3" color="#AA0044"><IL>
+Синтаксисі:<br><i class=vydel>[Private/Public][Static]<br>Function(</i>[Параметрлердің тізімі]<i class=vydel>)</i><br>Операторлар тобы<br>
+Функция атауы = Мән<br><i class=vydel>End Function</i>
+<br>Егер <i class=vydel>Public</i> мінездемесі болса бұл функцияға жоба ортасының қай жерінен болсада жетуге болады. 
+<i class=vydel>Private</i> болса, жету орынды тек модул ортасында.<i class=vydel>  Static -</i>процедураның айнымалылары тұрақты дегенді білдіреді(шақырылған сайын мәндерін өшірмейді). 
+<br>Параметрлерді тапсыру синтаксисі:<br><i class=vydel>[Optional][ByVal/ByRef]</i>   Айнымалы атауы  <i class=vydel>As</i> Типы<i class=vydel>[=</i> Мәні <i class=vydel>] </i><br>Айнымалының типын көрсету өте маңызды іс. Міндетті түрде
+көрсетілмейтін параметрдің алғашқы мәнін көрсету керек. Егер ол айнымалы тізімнен түсіп қалса, интерпретатор өзі алғашғы мәнді айнымалыға меншіктей қояды. Параметрдің
+міндетті емес екенін <i class=vydel>Optional</i> кілттік сөзі танытады. Ал, <i class=vydel> ByRef, ByVal </i>кілттік сөздері параметрдің не мәні, не сілтемесі арқылы тапсырылатынын көрсетеді. Бұл екі айырмашылықты мұқият түсініп алу қажет, айтпесе күтпеген нәтижелерге тап болуыңыз мүмкін.
+Функцияны шақырғанда оның атын өрнек арасында жазу керек, сол жағынан дөңгелек жақша ішінде, бар болса, параметрлердің тізімін көрсетіп. 
+Функция мән туындап сол өрнектің есебіне қайырып қосады. Процелура мән қайырмайды, ал функция болса, міндетті түрде шақырған жерге мән қайырады.
+</td></tr>
+<tr><td class="abz"><p align="left"><font size="4" color="Gray"><i><b>
+<Center>Таңдау конструкциялары</center></font></b><font size="3" color="#AA0044"> 
+Кей жағдайларда айнымалыға мәнді белгілі шарттың орындалуы бойынша меншіктеу керек болады. Ондайда VBA келесі операторларды қолдануға ұсынады:
+<div style="width:90vw;border:3px solid white;">
+<UL>
+<li><i class=vydel>Switch(Шарт1, Мән1, Шарт2, Мән2,...)</i><br>
+Dim Baga<br>
+Dim Akil<br>
+Baga = 5 <br>
+Akil=Switch( Baga<4,"Тапсырмапсын ғой!", Baga>=4,"Жарайсын батыр!")<br>
+MsgBox Akil <br> Akil мәні меншіктеледі Baga мәніне қарай.
+<li><i class=vydel>IIF(Өрнек, Шындықтағы, Жалғандағы)</i><br>
+Dim Baga<br>
+Baga=4<br>
+MsgBox Iif(Baga,"Тапсырмапсын ғой!","Жарайсын батыр!")  
+ Бұл жағдайда экран бетіне екінші хабарлама шығады.<br>
+<li>
+<i class=vydel>Choose(Индекс, Мән1, Мән2, Мән3,...)</i><br>
+Dim Baga<br>
+Dim Soz As String<br>
+Baga=4<br>
+'Soz=Choose(Baga,
+"Қанағатсыз","Қанағатсыз",
+"Қанағат","Жақсы","Үздік")
+ Soz айнымалысының мәні болады "Жақсы" жолы.<br>
+</ul></font>
+</div>
+</td></tr>
+<tr><td class="abz"><p align="left"><font size="4" color="Gray"><i><b>
+<Center>Циклдан мерзімсіз шығу</center></font></b><font size="3" color="#AA0044"><IL>
+Кейде есептеу үрдісін тоқтату немесе үзу керек болады. Кейде араласып та кету керек. Сол үшін келесі операторлар бар:
+<IL><li><i class=vydel>DoEvents-</i> тосып қалған процестерді эорлап орындату. Кейде ұзын процестер ресурстарды ұстап басқаларға жұмыс істетпейды, сонда осы оператор көмектеседі.
+<li><i class=vydel>End-</i> есептеу тоқтайды. Айнымалыла өшеді, файлдар жабылады. Есеп процесін басынан бастау керек.
+<li><i class=vydel>Stop-</i>есепті кідіртеді. Айнымалылар мен файлдарда еш өзгеріс тумайды. Тоқтаған жерден процесті жалғастыру болады.
+</il>
+</td></tr>
+<tr><td class="abz"><p align="left"><font size="4" color="Gray"><i><b>
+<Center>Сыртқы сілтемелер</center></font></b><font size="3" color="#AA0044"><IL>
+Сыртқы сілтемелер тілген кірмейтін басқа библиотекалардың функциялары жету үшін қолданылады. Мысалы, API функцияларына.
+</td></tr>
+<tr><td class="abz"><p align="left"><font size="4">
+<Center><A href="VBA_6.html">VBA-ның редакторы мен жобалары туралы</a></center></font>
+</p></font>
+</td></tr>
+</table>
+<br>
+</div>
+
+
+<div id="TS" 
+style="border:3px solid red;position:fixed;z-index:999;display:none;opacity:1;
+overflow:auto;left:10vw;top:0px;width:80vw;background-color:lavender;" 
+onclick='$(this).css("display","none"); $("#opener").css("display","block"); ' title='Бетінен соғып жап'>
+<DIV id=text1 align=center>
+<TABLE border=0 cellSpacing=1 cellPadding=2 width="100%" bgColor=lightblue>
+  <TBODY>
+      	  <TH align=center><FONT color=Brown size=5 face="Times New Roman">Майқы би</FONT></th> 
+		  <TR>
+    <TD bgColor=#ffffe1 align=center><FONT color=Gray size=3 face="Times New Roman">
+ Естіге айтқан тура сөз,<br>
+ Шыңға тіккен тумен тең.<br>
+ Есерге айтқан тура сөз,<br>
+ Құмға сіңген сумен тең.<br></font>
+<td valign=top bgColor=#ffffe1 align=center><img src=ma2.jpg>
+	  	  </TD></TR></TBODY></TABLE></DIV>
+</td></table></div>
+</form>
+
+
+<div id="san" style="display: none;">
+        <!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+    (function (m, e, t, r, i, k, a) {
+        m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+        k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+    })
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(99545770, "init", {
+        clickmap: true,
+        trackLinks: true,
+        accurateTrackBounce: true
+    });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/99545770" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+ 
+        <!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+    (function (m, e, t, r, i, k, a) {
+        m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+        k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+    })
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(103496518, "init", {
+        clickmap: true,
+        trackLinks: true,
+        accurateTrackBounce: true
+    });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/103496518" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function (d, w, c) {
+        (w[c] = w[c] || []).push(function() {
+            try {
+                w.yaCounter10909876 = new Ya.Metrika({id:10909876, enableAll: true});
+            } catch(e) {}
+        });
+    
+        var n = d.getElementsByTagName("script")[0],
+            s = d.createElement("script"),
+            f = function () { n.parentNode.insertBefore(s, n); };
+        s.type = "text/javascript";
+        s.async = true;
+        s.src = (d.location.protocol == "https:" ? "https:" : "http:") + "//mc.yandex.ru/metrika/watch.js";
+
+        if (w.opera == "[object Opera]") {
+            d.addEventListener("DOMContentLoaded", f);
+        } else { f(); }
+    })(document, window, "yandex_metrika_callbacks");
+</script>
+<noscript><div><img src="//mc.yandex.ru/watch/10909876" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function (d, w, c) {
+        (w[c] = w[c] || []).push(function() {
+            try {
+                w.yaCounter21623668 = new Ya.Metrika({id:21623668,
+                    clickmap:true,
+                    trackLinks:true,
+                    accurateTrackBounce:true});
+            } catch(e) { }
+        });
+
+        var n = d.getElementsByTagName("script")[0],
+            s = d.createElement("script"),
+            f = function () { n.parentNode.insertBefore(s, n); };
+        s.type = "text/javascript";
+        s.async = true;
+        s.src = (d.location.protocol == "https:" ? "https:" : "http:") + "//mc.yandex.ru/metrika/watch.js";
+
+        if (w.opera == "[object Opera]") {
+            d.addEventListener("DOMContentLoaded", f, false);
+        } else { f(); }
+    })(document, window, "yandex_metrika_callbacks");
+</script>
+<noscript><div><img src="//mc.yandex.ru/watch/21623668" style="position:absolute; left:-9999px;" alt="" />
+</div></noscript>
+<!-- /Yandex.Metrika counter -->
+ </div>
+
+
+</body>
+</html>
+

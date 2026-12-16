@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html>
+<head>
+ 			<title>2-VBAда деректер</title>
+			<meta  charset="Utf-8" />    
+ <meta name="keywords" content="VBA,дерек типтері,массивтер,жазбалар">
+ <meta name="description" content="VBAда деректерді жадыда орналастыру туралы баяндама">
+ <meta name="yandex-verification" content="b6342b656746330a" /> 
+ <meta name="google-site-verification" content="5hjGpOn2Z0sJOXHTZkZTbKN5ZCpV0RJNbbpj9yLz1CY" />
+   <meta name="viewport" content="initial-scale=1.0;
+    minimum-scale=1.0;
+    width=device-width,
+    height=device-height,
+    user-scalable=yes" /> 
+	
+
+<link rel="canonical" href="https://a2asai.free.je/VBA/VBA_2.html" />
+	
+<LINK href="vba.css" type=text/css rel=stylesheet>	
+	<script src="../Scripts/jquery.min.js"></script>	
+	<script src="../forSMT/jquery.ui.widget.js"></script>
+  <style  type="text/css">
+#boda{
+width:98vw;
+ height:100%;
+ position:absolute;
+ border:0px solid red;
+ overflow:scroll;
+ }
+.glt{width:97vw;
+height:90vh;
+border:1px solid cyan;
+border-collapse:collapse;
+overflow:auto;
+position:absolute;
+top:3vh;
+ overflow:scroll;
+} 
+
+#lcol{
+position:fixed;
+top:0;
+ height:100%;
+background-color:beige;
+z-index:99;
+width:0vw;
+padding:10px;
+display:none;
+cursor:hover;
+opacity:1;
+}
+#pcol{
+position:fixed;
+
+padding:10px;
+overflow:auto;
+vertical-align:top;
+text-align:left;
+display:none;
+top:0vh;
+ height:100%;
+left:40vw;
+width:80vw;
+z-index:99;
+border:1px solid brown;
+background-color:beige;
+opacity:1;
+}
+.abz{
+border:1px solid green;}
+a{color:green;}
+a:hover{color:red;
+}
+#opener{
+border:2px double blue;
+text-align:center;
+display:none;
+background-color:khaki;
+}
+</style>
+
+
+<script type="text/javascript" >
+$.fx.speeds._default = 0;
+$(document).ready(function()
+{
+$(".submenu").mousemove(function(){$(".submenu").show();})
+$(".submenu").mouseout(function(){$(".submenu").hide();})
+$(".account").mouseover(function(){$(".submenu").show();})
+$(".account").mouseout(function(){$(".submenu").hide();});
+
+//Mouseup textarea false
+$(".submenu").mouseup(function()
+{
+return false
+});
+$(".account").mouseup(function()
+{
+return false
+});
+//Textarea without editing.
+$(document).mouseup(function()
+{
+//$(".submenu").hide();
+$(".account").attr('id', '');
+});
+});
+	</script>		
+	
+<script type="text/javascript" >
+var shl,shr;
+$(document).ready(function()
+{
+
+$("#lcol").css("height",$(".glt").height());
+$("#pcol").css("height",$(".glt").height());
+
+ $("#TS").css("top",$(".glt").css("top")); 
+ 
+$("#TS").css("height",((screen.width>420)?48:60)+"vh");
+$("#rts").css("height",((screen.width>420)?47:59)+"vh");
+
+$("#TS").css("width",((screen.width>420)?60:80)+"vw");
+$("#rts").css("width",((screen.width>420)?60:80)+"vw");
+
+$("#TS").css("left",((screen.width>420)?18:10)+"vw");
+
+shl=((screen.width<420)?60:25) +"vw";
+shr=((screen.width<420)?22:66)+"vw";
+});
+	//    $("#syrt").stop().animate({ scrollLeft: $('#der'+par).offset().left - $("#syrt").offset().left + $("#syrt").scrollLeft()-6 });
+
+	</script>		
+
+	</head>
+<body  id="boda" background="../bckg4.gif" style="background-color: rgb(238, 255, 255);">
+<form id="form1">
+<img style="position:absolute;top:0vh;left:3vw;" id="lbag" src="../suretter/hab32.png" 
+onmousemove='$("#lbag").css("display","none"); $("#lcol").show(); $("#lcol").animate({left:"0vw",width:shl});
+$("#pcol").hide();$(this).hide();  $("#opener").css("display","block");  ' />
+ 
+<div id="lcol" rowspan="2" valign="top">
+<p align="center" style="color:maroon; font-family:Times New Roman; font-size:18px;">Программалаушылар фолклорынан...</p>
+<p><font size="3" color="maroon" face="Times New Roman">
+"Переводы как женщины: если верны, то некрасивы, а если красивы, то неверны."<br><br>
+Қазақшалағанда:<br>
+"Аудармалар (тәржімелер) қыздар сияқты: сенімді болса әдемі емес, әдемі шықса - сенімсіз."<br>
+<p color=blue align=right>(Моисей Сафир) ..
+</font></p>
+<div class="demo" style="left:0px;" >
+<label onclick='$("#TS").css("display","inline-table");$(this).css("display","none");' 
+id="opener" >Абай сөзі</label></div>
+<div >
+<p style="color:tomato; font-size:14px;">
+Абайдың бір қара сөзін көрем десеңіз осы батырманы басыңыз.</p><p style="font-size:18px;"><A href="VBA_7.html"  title="Бұл саған керек болар">Қазақ тіліне Макрос.</a></p>
+</div>
+
+</div>
+
+
+<img  id="pbag" style="position:absolute;top:0vh;left:93vw;" src="../suretter/eskertu32.png"  
+onmouseover=' $("#pcol").show();
+$("#pcol").css("left","101vw");  
+$("#pcol").animate({left:shr});
+$("#lcol").css("display","none");
+$("#pbag").css("display","none");$(this).hide();' />
+
+
+	
+<div id="pcol" valign="top"
+ style="position:fixed;top:0;display:none;background-color:beige;z-index:99;" >
+ <br>
+		<div class="dropdown">
+	<a class="account" >
+	<span class="Tglgu">Тақырыпта жылжу</span>
+	</a>
+	<div class="submenu" style="display: none; ">
+	  <ul class="root">
+<li >
+      <a href=../index.html >Сайт басына</a>
+	    </li>
+	    <li >
+	      <a href="VBA_0.html">Негізгі ұғымдарға</a>
+	    </li>
+	   <li >
+	      <a href="VBA_1.html">Дерек типтеріне</a>
+	    </li>
+	    <li>
+	      <a href="VBA_2.html">Қарапайым типтерге</a>
+	    </li>
+	    <li>
+	      <a href="VBA_3.html">Күрделі типтерге</a>
+	    </li>
+		<li>
+	      <a href="VBA_4.html">Басқарушы структураларына</a>
+	    </li>
+		<li>
+	      <a href="VBA_6.html">Макротілде программалауға</a>
+	    </li>
+		<li>
+	        <a href="VBA_7.html">Қазақ мәтіні мен макростар туралы</a>
+		</li>
+	<li>
+		      <a href="ForMACROS.html">Макростарға сілтемелер</a>
+	    </li>
+	</ul>
+	</div>
+	</div> <br> <br>	
+
+ <img src="../240ReclamProg.gif" />
+ 
+<div >
+<span style="text-align:left;color:blue;font-size:10px;font-family:Times New Roman;font-weight:bold;"><i>
+...Қазақ тілі – қазақтың ана тілі,<br> 
+Бірақ оған адам аз бас иетін. <br> 
+Қазақ тілі – қазақтың дара тілі, <br> 
+Кейбіреулер түсінбес қасиетін. <br> 
+Кейбіреулер өз тілін шұбарлайды, <br> 
+Орыс тілі сіңген ғой санамызға. <br> 
+Неге олар «тілім» деп қуанбайды, <br> 
+Шынымен-ақ басқа боп барамыз ба? ...<br></i></span>
+ Сұлтанмахмұт Торайғыров
+</div>
+<br><font size=3><A href="https://1drv.ms/u/c/5eb30f0563b61d6f/IQCPhFFvBvykSY1DU6-6jS6NASiownLd7UfvFbDvb_2HRok?e=EohaYn">Интернеті жоқ ауылдардың<br> мұғалімдеріне мына тестер<br> қолайлы келеді</a></font>
+</font>	</div>
+</div>
+
+
+
+
+<div id="QQQ" style="border:0px solid blue;top:3vh;display:block;z-index:0;
+position:absolute;left:0;width:99vw;height:80vh;" 
+ onmouseover='
+  $("#lcol").animate({left:("-"+shl),width:"0vw"});
+ $("#lbag").css("display","block"); 
+ $("#pcol").animate({left:"101vw"});
+ $("#pbag").css("display","block"); ' >
+
+<table class="glt"><tr  valign="top">
+<p align="center"><br>
+<font color="#0080A0" size=5><i>Деректердің типтері мен операциялары<b>
+</i></font></p>
+<td class="abz" align="left" style="color:brown; font-size:14px; "><br><br><br>
+<p>VBA көпдеген қарапайым типтерді қолдайды. Кейбіреулерін айнымалылардың атауларыына арнайы белгі (%, $, & с.с.) қосып танытуға болады. Бірақ
+ол тәртіптен алыс болған жөн. Деректердің типтерін кілттік сөздер арқылы айқын көрсетіп отырған дұрыс болады. Келесі кестеде айнымалының типіне қарай 
+жадыдан алатын орындарының көлемдері көрсетілулі және сол орынға түсетін айнымалының мәндері мінезделген:
+<tr><td class="abz">
+<Center><p style="font-size:24px; color:green; font-style:italic;">Айнымалылардың типтік мінездемелері</p><p>
+<table style="text-align:center; border:1px solid gray;border-collapse:collapse; color:RoyalBlue4; font-size:14px; font-style:italic;"><tr><th  class="ishi">Типі</th><th class="ishi">Жады көлемі</th><th class="ishi">Сипаттамасы</th></tr>
+<tr><td class="ishi">Boolean</td><td class="ishi">2 байт</td><td class="ishi">Логикалық(булдік) мәндер</td></tr>
+<tr><td  class="ishi">Integer</td><td class="ishi">2 байт</td><td class="ishi">Бүтін сандар</td></tr>
+<tr><td class="ishi">Long</td><td class="ishi">4 байт</td><td class="ishi">Екіесе ұзындықтағы бүтін сандар</td></tr>
+<tr><td class="ishi">Single</td><td class="ishi">4 байт</td><td class="ishi">Жүзгіш нүктелі бөлшек сандар (жүзгіштер)</td></tr>
+<tr><td class="ishi">Double</td><td class="ishi">8 байт</td><td class="ishi">Екіесе дәлдіктегі жүзгіштер</td></tr>
+<tr><td class="ishi">Currency</td><td class="ishi">8 байт</td><td class="ishi">Ақша форматындағы сандар</td></tr>
+<tr><td class="ishi">Date</td><td class="ishi">8 байт</td><td class="ishi">Дата мен уақыт мәндері</td></tr>
+<tr><td class="ishi">String</td><td class="ishi">1 байт/символға</td><td class="ishi">Символдар (қаріптер) жолдары</td></tr>
+<tr><td class="ishi">Object</td><td class="ishi">4 байт</td><td class="ishi">Объекттерге сілтемелер</td></tr>
+<tr><td class="ishi">Variant</td><td class="ishi">16 байт</td><td class="ishi">Мәнімен анықталатын тип</td></tr>
+</table></center><br>
+<IL style="font-style:italic; color:brown;"><li>Boolean. Бүл типтегі айнымалылар тек екі мәнді қабылдай алады. Олар- логикалық мәндер: True - шын және False - жалған.
+<li>Integer. Бүтін санды бейнелейтін сифрлар тізбегі. Мән, -32768 және +32767, екі санмен шектеледі. Орынды аз алады, жету шапшан.
+<li>Long.Бұл сандар орынды көбірек алады. Шектері: -2147483648 және +2147483647. Бүтінсандық арифметикаға қолайлы.
+<li>Single. Бөлшек сандардың типы. Яғни сан бейнесінде нүкте болу керек. Шектері: теріс сандары үшін -3.402823E+38 мен -1.401298E-45,
+оң сандар үшін: 1.401298E-45 пен 3.402823E+38. Сандардың дәлдігі нүктеден соң 6 таңбаға жетеді.
+<li>Double. Бұл тип сандардың дәлдігін нүктеден соң 14 таңбаға жеткізеді. Шектері: теріс сандары үшін -1.7976931346232E+308 бен -4.94065645841247E-324,
+оң сандар үшін: 4.94065645841247E-324 пен 1.79769313486232E+308.
+<li>Currency. Шектері: теріс сандары үшін -922'337'203'685'477.5808 бен +922'337'203'685'477.5807. Сандардың дәлдігі нүктеден соң 4 таңбаға жетеді. Ақша есептерін жүргізу
+қолайлы да тиімді.
+<li>Date. 100-ші жылдың 1-ші қантарынан бастап 9999-шы жылдың 31-ші желтоқсанына дейнгі даталарды бейнелеп қамтиды. Дата мәндері #...# немесе "..."таңбаларымен қоршалады.
+<li>String. Ұзындығы екі миллиард таңба (қарыпқа) жетуі мүмкін. Бұндай мәндер қос тырнақша арасында лөрсетілуы керек. Жолдардың ұзындығы тұрақтыланып көрсетілуы мүмкін,
+онда ол ұзындық 65536 дан аспауы міндет.
+<li>Object. Обхектілік типті Object кілттік сөзбен анықтауға болады, немесе нақты объектің типын жазу арқылы. Объектілі тип шын мағнасында сілтеме болады,
+аталған типты объектке нұсқайтын. Бұндай типті шамаға мән меншіктеу  Set операторы арқылы орындалады.
+<li>Variant. Бұл типты айнымалы кезкелген типтегі мәнді қабылдай алады. Тип нақтылынады меншіктеу кезінде. Іске қосылады, егер айнымалының типы көрсетілмесе немесе мүлде жарияланбаса.
+Орынды жадыда көп алады, жету амалы баяу өтеді, программаны түзеу кезінде біраз қыйыншылық тудырады.
+</IL>
+</td></tr>
+</p></td></tr></div>
+<div align="center">
+<p align="center">
+<font color="#0080A0" size=5><i><b>
+</i></font></p>
+<tr><td class="abz"><p align="left"><font size="4" color="Gray"><i><b>
+<Center>Массивтер</center></font></b><font size="3" color="#AA0044"><IL>
+Әрқайсысына жету үшін ортақ атауы мен кезектегі номері жеткілікті болатын, бір типтегі айнымалылардың жиынын массив деп атайды. Массивты қолданған көпшілікті амалдарды 
+программалауға келгенде істі әдеуір жеңілдетеді. Массивтер бір өлшемді, екі өлшемді немесе көп өлшемді болады, яғни өлшемдігі жариялану керек. Әр өлшемдегі элементтер санын өлшем ұзындығы дейді. 
+Өлшемдегі нақты орынды индексі арқылы көрсете аламыз. Индекстың төменгі және жоғарғы шегі болады. VBA да программаны орындау барысында мөлшер ұзындықтары өзгертуге
+мүмкіндік бар ReDim операторы арқылы.
+
+</td></tr>
+<tr><td class="abz"><p align="left"><font size="4" color="Gray"><i><b>
+<Center>Пайдаланушы анықтайтын типтер</center></font></b><font size="3" color="#AA0044"><IL>
+Пайдаланушы анықтайтын типтер кейде жазулар немесе структуралар деп аталуы мүмкін. Бұлар әртүрлі қарапайым немесе күрделі типтердің қосындысы болуы мүмкін.
+Бұл типтін жеке дерегіне жету құрамды атауы арқылы ғана орындалады. Байланысқан атаулар нүктемен ажыратылады. Пайдаланушының типын жариялағанда арнайы операторды пайдалану керек.
+Мысалы:<br>
+Type adam<br>
+aty As String *8<br>
+akesi As String *12<br>
+TuGy As Integer<br>
+End Type<br>
+
+</td></tr>
+<tr><td class="abz'><p align="left"><font size="4">
+<Center><A href="VBA_3.html">ОПЕРАЦИЯЛАР</a></center></font>
+</td></tr>
+</font></p></div>
+</td>
+</table>
+</div>
+
+
+<div id="TS" 
+style="border:3px solid gold;position:fixed;z-index:999;display:none;opacity:1;
+overflow:auto;left:10vw;top:0px;background-color:lavender;"  
+onclick='$(this).css("display","none"); $("#opener").css("display","block"); ' title="Мені соғып жап">
+<DIV id="rts" style="text-align:left;overflow:auto;padding:1vw;">
+<table>
+<th style="background-color:lightblue;text-align:center;">АБАЙ</th><tbody>
+<tr><td style="color:brown;font-size:16px;font-weight:normal;"><img src=abai.jpg style="float right;">
+... я қорқытпай, я параламай, ақылменен, не жерлеп, не сырлап айтқанменен еш нәрсеге көндіру мүмкін де емес. 
+Етінен өткен, сүйегіне жеткен, атадан мирас алған, ананың сүтімен біткен надандық әлдеқашан адамшылықтан кетірген.
+Өздерінің ырбаңы бар ма, дүрілдегі бар ма - сонысынан дүниеде ешбір қызықты нәрсе бар деп ойламайды,
+ойласа да бұрыла алмайды, сөз айтсаң, түгел тыңдап тұра алмайды, не көңілі, не көзі алаңдап тұрады.<br>
+Енді не қылдық, не болдық!
+</td></tr>
+</tbody></table>
+</DIV>
+</form>
+
+
+<div id="san" style="display: none;">
+        <!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+    (function (m, e, t, r, i, k, a) {
+        m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+        k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+    })
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(99545770, "init", {
+        clickmap: true,
+        trackLinks: true,
+        accurateTrackBounce: true
+    });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/99545770" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+ 
+        <!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+    (function (m, e, t, r, i, k, a) {
+        m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+        k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+    })
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(103496518, "init", {
+        clickmap: true,
+        trackLinks: true,
+        accurateTrackBounce: true
+    });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/103496518" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function (d, w, c) {
+        (w[c] = w[c] || []).push(function() {
+            try {
+                w.yaCounter10909876 = new Ya.Metrika({id:10909876, enableAll: true});
+            } catch(e) {}
+        });
+    
+        var n = d.getElementsByTagName("script")[0],
+            s = d.createElement("script"),
+            f = function () { n.parentNode.insertBefore(s, n); };
+        s.type = "text/javascript";
+        s.async = true;
+        s.src = (d.location.protocol == "https:" ? "https:" : "http:") + "//mc.yandex.ru/metrika/watch.js";
+
+        if (w.opera == "[object Opera]") {
+            d.addEventListener("DOMContentLoaded", f);
+        } else { f(); }
+    })(document, window, "yandex_metrika_callbacks");
+</script>
+<noscript><div><img src="//mc.yandex.ru/watch/10909876" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function (d, w, c) {
+        (w[c] = w[c] || []).push(function() {
+            try {
+                w.yaCounter21623668 = new Ya.Metrika({id:21623668,
+                    clickmap:true,
+                    trackLinks:true,
+                    accurateTrackBounce:true});
+            } catch(e) { }
+        });
+
+        var n = d.getElementsByTagName("script")[0],
+            s = d.createElement("script"),
+            f = function () { n.parentNode.insertBefore(s, n); };
+        s.type = "text/javascript";
+        s.async = true;
+        s.src = (d.location.protocol == "https:" ? "https:" : "http:") + "//mc.yandex.ru/metrika/watch.js";
+
+        if (w.opera == "[object Opera]") {
+            d.addEventListener("DOMContentLoaded", f, false);
+        } else { f(); }
+    })(document, window, "yandex_metrika_callbacks");
+</script>
+<noscript><div><img src="//mc.yandex.ru/watch/21623668" style="position:absolute; left:-9999px;" alt="" />
+</div></noscript>
+<!-- /Yandex.Metrika counter -->
+ </div>
+
+
+</body>
+</html>
+
