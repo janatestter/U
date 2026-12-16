@@ -1,0 +1,387 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+ 			<title>VBA macros-тары. Қысқаша мәлімет, Word, Excel қондырғылары</title>
+<meta  charset="Utf-8" />    
+<meta name=keywords content="Макростар,VBA, Word, Excel, программирование">
+ <meta name="description" content="VBAда деректерді жадыда орналастыру туралы баяндама">
+ <meta name="yandex-verification" content="b6342b656746330a" /> 
+ <meta name="google-site-verification" content="5hjGpOn2Z0sJOXHTZkZTbKN5ZCpV0RJNbbpj9yLz1CY" />
+   <meta name="viewport" content="initial-scale=1.0;
+    minimum-scale=1.0;
+    width=device-width,
+    height=device-height,
+    user-scalable=yes" /> 
+	
+<link rel="canonical" href="https://a2asai.free.je/VBA/ForMACROS.html" />
+<LINK href="vba.css" type=text/css rel=stylesheet>	
+	<script src="../Scripts/jquery.min.js"></script>	
+	<script src="../forSMT/jquery.ui.widget.js"></script>
+	
+  <style  type="text/css">
+#boda{
+ height:100%;
+ position:absolute;
+ border:0px solid red;
+ overflow:scroll;
+ }
+.glt{
+width:97vw;
+height:90vh;
+border:0px solid purple;
+border-collapse:collapse;
+overflow:auto;
+position:absolute;
+top:3vh;
+ overflow:scroll;
+ font-size:16px;
+} 
+.uia{border: 1px solid brown;
+border-collapse:collapse; 
+color:brown; 
+align:center; 
+font-size:14px;
+ }
+ .abz{
+border:1px solid green;}
+a{color:green;}
+a:hover{color:red;
+}
+#lcol{
+position:fixed;
+top:0;
+ height:auto;
+background-color:beige;
+z-index:99;
+width:0vw;
+padding:10px;
+display:none;
+cursor:hover;
+opacity:1;
+font-size;10px;
+}
+#pcol{
+position:fixed;
+padding:10px;
+overflow:auto;
+vertical-align:top;
+text-align:left;
+display:none;
+top:0vh;
+ height:auto;
+left:40vw;
+width:80vw;
+z-index:99;
+background-color:beige;
+opacity:1;
+font-size;10x;
+}
+
+#opener{
+border:2px double blue;
+text-align:center;
+display:none;
+background-color:khaki;
+}
+</style>
+
+	<script>
+$.fx.speeds._default = 0;
+
+	</script>
+
+<script type="text/javascript" >
+$(document).ready(function()
+{
+$(".submenu").mousemove(function(){$(".submenu").show();})
+$(".submenu").mouseout(function(){$(".submenu").hide();})
+$(".account").mouseover(function(){$(".submenu").show();})
+$(".account").mouseout(function(){$(".submenu").hide();});
+
+//Mouseup textarea false
+$(".submenu").mouseup(function()
+{
+return false
+});
+$(".account").mouseup(function()
+{
+return false
+});
+//Textarea without editing.
+$(document).mouseup(function()
+{
+//$(".submenu").hide();
+$(".account").attr('id', '');
+});
+});
+	</script>		
+	
+<script type="text/javascript" >
+var shl,shr;
+$(document).ready(function()
+{
+shl=((screen.width<420)?86:25) +"vw";
+shr=((screen.width<420)?18:78)+"vw";
+
+
+$(".glt").css("top",((screen.width>420)?7:8)+"vh");
+
+
+ $("#TS").css("top",$(".glt").css("top")); 
+ 
+$("#TS").css("height",((screen.width>420)?92.8:60)+"vh");
+$("#rts").css("height",((screen.width>420)?92.3:59)+"vh");
+
+$("#TS").css("width",((screen.width>420)?26:80)+"vw");
+$("#rts").css("width",((screen.width>420)?26:80)+"vw");
+
+$("#TS").css("left",((screen.width>420)?32:10)+"vw");
+$(".dropdown").css("left",((screen.width>420)?32:10)+"vw");
+
+$("#pcol").css("width",((screen.width>420)?20:80)+"vw");
+$("#lcol").css("width",((screen.width>420)?20:80)+"vw");
+
+$("#pcol").css("font-size",((screen.width>420)?16:13)+"px");
+$("#lcol").css("font-size",((screen.width>420)?16:13)+"px");
+
+$("#QQQ").css("width",screen.width-100);
+$("#boda").css("width",screen.width-100);
+});
+	//    $("#syrt").stop().animate({ scrollLeft: $('#der'+par).offset().left - $("#syrt").offset().left + $("#syrt").scrollLeft()-6 });
+
+	</script>		
+
+	</head>
+<body  id="boda" background="../bckg4.gif" style="background-color: rgb(238, 255, 255);">
+<form id="form1">
+<img style="position:absolute;top:0vh;left:3vw;" id="lbag" src="../suretter/hab32.png" 
+onmousemove='$("#lbag").css("display","none"); $("#lcol").show(); $("#lcol").animate({left:"0vw",width:shl});
+$("#pcol").hide();$(this).hide();  $("#opener").css("display","block");  ' />
+ 
+<div id="lcol" rowspan="2" valign="top">
+
+&emsp; Мына бетте біз, жиырма жылдай бұрын жасалған, оқуға көмекші құрал ретінде дайындалған программалады, ұсынып отырмыз.<br>&emsp;  Excel программасы әлі бір 10-15 жылдай қолданыста болатын 
+түрі бар. Сол себебтен ұсынылған программалар оқу үрдісіне аздаған септігін тигізер деген ойдамыз. <br>&emsp;Оқұшыға да оқытушыға да көмегі көп болар.  
+<br>&emsp;Тест іздеушілерге айтарымыз:<A href="../OlFlashter/Bio3TH.html"> Биология</a>, 
+<A href="https://a2asai.free.je/FIMA/Phyz812.html">Физика</a>,<A href="https://a2asai.free.je/FIMA/Chem1050.html">  Химия</a>,
+<A href="https://a2asai.free.je/OlFlashter/Geo3TH.html">  География</a> пәндерінікін осы сілтемедер арқылы алыңыз. <br> &emsp; Ал  <A href="https://a2asai.free.je/onush.html">  Математикадан сұрақтарды алу үшін </a> жаңа парақшаға ауысыңыз.</font>
+машықтануға мүмкіншілік беретін программаны алуыңыз орынды болар дейміз.<br>Алып, машықтанып, ойлансаңыз, олардың пайдасы мен септілігі мол екенін айқын көресіз.<br>
+&emsp;Басқа да құралдарды сайт парақтарын аралап сынап байқаңыз.
+<br><font face='Times New Roman'> 
+<A id=Shkz0 href=../index.html><img src=../retu.PNG width=26 valign=top align=left
+onmouseover="return overlib('<p class=vstret>Бас парақшаға бару</p>');" onmouseout="nd();"
+></a></font> 
+
+</div>
+
+
+<img  id="pbag" style="position:absolute;top:0vh;left:93vw;" src="../suretter/eskertu32.png"  
+onmouseover=' $("#pcol").show();
+$("#pcol").css("left","101vw");  
+$("#pcol").animate({left:shr});
+$("#lcol").css("display","none");
+$("#pbag").css("display","none");$(this).hide();' />
+
+
+	
+<div id="pcol" valign="top"
+ style="position:fixed;top:0;display:none;background-color:beige;z-index:99;" >
+Здесь предлагаются,  созданные лет двадцать назад для  EXCEL и адаптированные под новые версии табличного процессора, макросы.<br>&emsp;
+Хотя уже начинают предрекать скорый уход Excel с рынка ПО, похоже, что Excel еще продержится на рынке лет 10-15. Поэтому считаем возможным использовать в учебных целях предлагаемые разработки. Польза есть, вреда не будет. Весьма будет полезна учителям сельских школ, ученикам и студентам колледжей.
+<br>&emsp;Тем кто ищет тесты, предлагаем нижеследующие ссылки. Смотрите : <A href="../OlFlashter/Bio3TH.html"> Биология</a>, 
+<A href="https://a2asai.free.je/FIMA/Phyz812.html">Физика</a>,<A href="https://a2asai.free.je/FIMA/Chem1050.html">  Химия</a>,
+<A href="https://a2asai.free.je/OlFlashter/Geo3TH.html">  География</a> <br>  <A href="https://a2asai.free.je/onush.html"></a>
+ &emsp;Для обращения к вопросам по математике </a> смотрите другие страницы сайта.</font>
+Скачайте или откройте выбранные программки и поупражняйтесь. Надеемся, что получите много пользы. Не пожалеете!<br><font face='Times New Roman'>
+<A id=Shkz0 href="../index.html"><img src=../retu.PNG width=26 valign=top align=left></a></font> 	
+	</div>
+
+
+
+
+<div id="QQQ" style="border:0px solid red;top:3vh;display:block;z-index:0;
+left:0;width:98vw;height:100%;" 
+ onmouseover='
+  $("#lcol").animate({left:("-"+shl),width:"0vw"});
+ $("#lbag").css("display","block"); 
+ $("#pcol").animate({left:"101vw"});
+ $("#pbag").css("display","block"); ' >
+
+<table style="colspacing:0;cellspacing:0;cellpadding:0;border:0px solid red;width:100vw;"><tr class=perv >
+<td >
+<p style="align:left;  font-size: 14px; color:blue; ">
+ <marquee scrollamount="1" behavior="alternate"> Менің көрген затым бұл, Төкпей-шашпай қолданып, Ортаңа сүйреп тастадым...</marquee>
+</p>
+
+</tr></table>
+<table class="glt"  table-layout=fixed><tr  valign="top">
+<td >
+
+		<div class="dropdown"  style="text-align:center;">
+	<a class="account" >
+	<span class="Tglgu">Тақырыпта жылжу</span>
+	</a>
+	<div class="submenu" style="display: none; ">
+	  <ul class="root">
+       <li >
+      <a href=../index.html >Сайт басына</a>
+	    </li>
+	    <li >
+	      <a href="VBA_0.html">Негізгі ұғымдарға</a>
+	    </li>
+	   <li >
+	      <a href="VBA_1.html">Дерек типтеріне</a>
+	    </li>
+	    <li>
+	      <a href="VBA_2.html">Қарапайым типтерге</a>
+	    </li>
+	    <li>
+	      <a href="VBA_3.html">Күрделі типтерге</a>
+	    </li>
+		<li>
+	      <a href="VBA_4.html">Басқарушы структураларына</a>
+	    </li>
+		<li>
+	      <a href="VBA_6.html">Макротілде программалауға</a>
+	    </li>
+		<li>
+	      <a href="VBA_7.html">Қазақ мәтіні мен макростар туралы</a>
+	    </li>
+	
+	</ul>
+	</div>
+	</div> 
+<br>
+Мына жерлерде аталған программалардың файлдары жатыр:<br>
+<A href="./VTT_K.xlsm">VTT_K.xlsm</a>
+<br>
+<A href="./VTT_R.xlsm">VTT_R.xlsm</a><br>
+<br>
+<A href="./KZEconometricsNew.xlsm">KZEconometricsNew.xlsm</a>
+<br>
+<A href="./RUEconometricsNew.xlsm">RUEconometricsNew.xlsm</a><br><br>
+
+<br>
+<A href="./LP_SimplexM.xlsm">LP_SimplexM.xlsm</a>
+<br>
+<A href="./LP_SimplexMRu.xlsm">LP_SimplexMRu.xlsm</a><br><br>
+
+<span style="color:brown;">Интеллект (зердемді) тексерем, күнделікті мектеп ортасында пайдаланамын деген оқытушыларға, &shy;
+ арнайы Excel программасында макрос-қолдаңба жасалды</span><br>
+<A href="./IQ_K.xlsm">VTT_K.xlsm</a><br><br>
+
+Макростарға қоса тесттерді қалай құрастыру керек деген мысал файлдарын ұсынамыз. Оларды <A href="./Examples.zip">мына жерден</a> алып пайдаланыңыз.
+Жас оқытушылармен студентерге өте көмекші үлгі деп ойлаймыз.
+<br>&emsp;"Жүктеулер" ("Загрузка") папкасынан көшіріп алып, еркін, қай жерде болсада, қолдана аласыз 
+</td>
+</tr>
+</table>
+</div>
+
+<div id="TS" 
+style="border:3px solid gold;position:fixed;z-index:999;display:none;opacity:1;
+overflow:auto;left:10vw;top:0px;background-color:lavender;"  
+onclick='$(this).css("display","none"); $("#opener").css("display","block"); 'title='Реттеулерді салыстыру'>
+<DIV id="rts" style="text-align:center;overflow:nowrap;padding:0.1vw;vertical-align:middle;">
+<img src=alphabeT2.bmp style="height:100%" /></div>
+</DIV>
+</form>
+
+
+<div id="san" style="display: none;">
+        <!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+    (function (m, e, t, r, i, k, a) {
+        m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+        k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+    })
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(99545770, "init", {
+        clickmap: true,
+        trackLinks: true,
+        accurateTrackBounce: true
+    });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/99545770" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+ 
+        <!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+    (function (m, e, t, r, i, k, a) {
+        m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+        k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+    })
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(103496518, "init", {
+        clickmap: true,
+        trackLinks: true,
+        accurateTrackBounce: true
+    });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/103496518" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function (d, w, c) {
+        (w[c] = w[c] || []).push(function() {
+            try {
+                w.yaCounter10909876 = new Ya.Metrika({id:10909876, enableAll: true});
+            } catch(e) {}
+        });
+    
+        var n = d.getElementsByTagName("script")[0],
+            s = d.createElement("script"),
+            f = function () { n.parentNode.insertBefore(s, n); };
+        s.type = "text/javascript";
+        s.async = true;
+        s.src = (d.location.protocol == "https:" ? "https:" : "http:") + "//mc.yandex.ru/metrika/watch.js";
+
+        if (w.opera == "[object Opera]") {
+            d.addEventListener("DOMContentLoaded", f);
+        } else { f(); }
+    })(document, window, "yandex_metrika_callbacks");
+</script>
+<noscript><div><img src="//mc.yandex.ru/watch/10909876" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function (d, w, c) {
+        (w[c] = w[c] || []).push(function() {
+            try {
+                w.yaCounter21623668 = new Ya.Metrika({id:21623668,
+                    clickmap:true,
+                    trackLinks:true,
+                    accurateTrackBounce:true});
+            } catch(e) { }
+        });
+
+        var n = d.getElementsByTagName("script")[0],
+            s = d.createElement("script"),
+            f = function () { n.parentNode.insertBefore(s, n); };
+        s.type = "text/javascript";
+        s.async = true;
+        s.src = (d.location.protocol == "https:" ? "https:" : "http:") + "//mc.yandex.ru/metrika/watch.js";
+
+        if (w.opera == "[object Opera]") {
+            d.addEventListener("DOMContentLoaded", f, false);
+        } else { f(); }
+    })(document, window, "yandex_metrika_callbacks");
+</script>
+<noscript><div><img src="//mc.yandex.ru/watch/21623668" style="position:absolute; left:-9999px;" alt="" />
+</div></noscript>
+<!-- /Yandex.Metrika counter -->
+ </div>
+
+ 
+</body>
+</html>
+
