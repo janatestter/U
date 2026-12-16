@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /*.exe$
+Disallow: /*.zip$
+Disallow: /*.pdf$
+Disallow: /wp-admin/
+Disallow: /includes/
+Disallow: /*.js$
+Host: https://a2asai.free.je 
+Sitemap: https://a2asai.free.je/Sitemap.xml
