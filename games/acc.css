@@ -1,0 +1,32 @@
+a {color:navy;}
+a:hover{color:magenta;}
+
+#accordeon, #accordeon1 {
+height:100%;
+	width: 88vw;
+	text-align:left;
+	border: 10px solid lightblue;
+	box-shadow: 0 0 10px grey;
+	margin: 10px;
+	background-color:#CDC9A5;
+}
+
+.acc-head {
+	padding: 5px 10px;
+	background: #c0c0c0;
+	cursor: pointer;
+	height:3.4vh;
+	}
+
+.acc-body {
+overflow:hide;
+border:1px solid brown;
+	padding: 5px;
+font-size:12px;
+	margin-bottom: 5px;
+	display: none;
+}
+
+summary:hover {cursor:pointer; color:brown;}	
+.lbls{border:1px solid gold;
+    border-radius: 8px;}
