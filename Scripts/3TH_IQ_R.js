@@ -182,7 +182,7 @@ moveSvgLine();
 	 $("#tup").css('left',(isMobile)?'70vw':'74vw');
 korset(!1) ;
   		 }),
-	 $("#tup").click(function () {window.location = "http://a2asai.free.je/index.html"})			 
+	 $("#tup").click(function () {window.location = "https://janatestter.github.io/U/index.html"})			 
 	// }) 
 		 });
 //=======
