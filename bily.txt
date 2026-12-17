@@ -1,0 +1,3 @@
+Эконометрика                                                                              econo.txt
+ПАЯ                                                                                       pai.txt
+Новая                                                                                     nova.txt 

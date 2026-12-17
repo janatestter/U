@@ -1,0 +1,7 @@
+﻿ARCHIVE                                                                                   Mathem.zip
+Производные                                                                               Proizvodn48.a2a
+Матричная алгебра                                                                         MetAlg60.a2a
+МатАнализ                                                                                 MatAnaliz24.a2a
+Интегралы                                                                                 Integral37.a2a
+Функции                                                                                   Funksyi36.a2a
+Решение уравнений                                                                         Uravnenie36.a2a               

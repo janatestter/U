@@ -1,0 +1,5 @@
+﻿﻿ARCHIVE                                                                                   TestAllx2.zip
+Қазақстан тарихы                                                                          tarTest250.a2a
+Орыс тілі                                                                                 RusTest250.a2a
+Қазақ тілі                                                                                kazTest250.a2a
+Математика                                                                                mathTest250.a2a
