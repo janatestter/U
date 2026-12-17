@@ -5,5 +5,5 @@ Disallow: /*.pdf$
 Disallow: /wp-admin/
 Disallow: /includes/
 Disallow: /*.js$
-Host: https://a2asai.free.je 
-Sitemap: https://a2asai.free.je/Sitemap.xml
+Host: https://github.com/janatestter/U
+Sitemap: https://github.com/janatestter/U/Sitemap.xml
