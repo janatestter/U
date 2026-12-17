@@ -1,0 +1,85 @@
+
+.sideblock .content H3 {
+	TEXT-ALIGN: left
+}
+.sideblock .content H2 {
+	TEXT-ALIGN: left
+}
+.sideblock {
+	MARGIN-BOTTOM: 1em; WIDTH: 100%
+}
+.sideblock .header { background-color:cyan;
+color:red;	BORDER-RIGHT: 1px solid; PADDING-RIGHT: 4px; BORDER-TOP: 1px solid; PADDING-LEFT: 4px; PADDING-BOTTOM: 4px; BORDER-LEFT: 1px solid; PADDING-TOP: 4px; BORDER-BOTTOM: 1px; TEXT-ALIGN: left
+}
+.sideblock .header .hide-show {
+	FLOAT: right
+}
+.sideblock .header .hide-show IMG.hide-show-image {
+	MARGIN-TOP: 0.25em; WIDTH: 11px; HEIGHT: 11px
+}
+.sideblock .header .commands {
+	CLEAR: both; MARGIN-TOP: 0.3em
+}
+.sideblock .header .commands A {
+	MARGIN: 0px 2px
+}
+.sideblock .content {
+	BORDER-RIGHT: 1px solid; PADDING-RIGHT: 4px; BORDER-TOP: 1px solid; PADDING-LEFT: 4px; PADDING-BOTTOM: 4px; BORDER-LEFT: 1px solid; PADDING-TOP: 4px; BORDER-BOTTOM: 1px solid
+}
+.sideblock .content HR {
+	BORDER-TOP: 1px solid; MARGIN-TOP: 4px; MARGIN-BOTTOM: 4px; BORDER-RIGHT-STYLE: none; BORDER-LEFT-STYLE: none; HEIGHT: 1px; BORDER-BOTTOM-STYLE: none
+}
+#left-column .hidden .header {
+	BORDER-BOTTOM: 1px solid
+}
+#right-column .hidden .header {
+	BORDER-BOTTOM: 1px solid
+}
+#left-column .hidden .content {
+	DISPLAY: none
+}
+#right-column .hidden .content {
+	DISPLAY: none
+}
+.sideblock .list {
+	WIDTH: 100%
+}
+.sideblock .list .c0 {
+	PADDING-RIGHT: 2px; PADDING-LEFT: 2px; PADDING-BOTTOM: 2px; PADDING-TOP: 2px
+}
+.sideblock .footer {
+	MARGIN-BOTTOM: 4px; TEXT-ALIGN: center
+}
+.sideblock .header .hide {
+	MARGIN-RIGHT: 6px
+}
+.sideblock .header .edit {
+	MARGIN-RIGHT: 6px
+}
+.sideblock .content .head {
+	MARGIN-TOP: 10px
+}
+.sideblock .header {
+	BORDER-LEFT-COLOR: red; BORDER-BOTTOM-COLOR: red; BORDER-TOP-COLOR: red; BORDER-RIGHT-COLOR: red;
+}
+.sideblock {
+	BORDER-LEFT-COLOR: #c6bda8; BORDER-BOTTOM-COLOR: #c6bda8; BORDER-TOP-COLOR: #c6bda8; BORDER-RIGHT-COLOR: #c6bda8
+}
+.sideblock .content {
+	BORDER-LEFT-COLOR: #c6bda8; BORDER-BOTTOM-COLOR: #c6bda8; BORDER-TOP-COLOR: #c6bda8; BACKGROUND-COLOR:#ccccff; BORDER-RIGHT-COLOR: #c6bda8
+}
+.sideblock .footer {
+	BORDER-TOP-COLOR: #c6bda8
+}
+.sideblock .header .hide-show IMG.hide-show-image {
+	BACKGROUND: url(switch_minus.gif) no-repeat 50% bottom
+}
+.hidden .header .hide-show IMG.hide-show-image {
+	BACKGROUND: url(switch_plus.gif) no-repeat 50% bottom
+}
+.sideblock .content .post .head .date {
+	COLOR: #000000
+}
+.sideblock .content .post .head .name {
+	COLOR: #000000
+}
