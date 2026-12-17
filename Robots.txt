@@ -5,5 +5,4 @@ Disallow: /*.pdf$
 Disallow: /wp-admin/
 Disallow: /includes/
 Disallow: /*.js$
-Host: https://github.com/janatestter/U
-Sitemap: https://github.com/janatestter/U/Sitemap.xml
+Sitemap: https://janatestter.github.io/U/Sitemap.xml
