@@ -1,9 +1,8 @@
 <!DOCTYPE html>
 <HTML>
 <head>
-<meta name="google-site-verification" content="kbJp4j1mXh9IDgzHnAjinAB57R68jolroF1xCZLZAZI" />
-	<meta charset="UTF-8" /> 
-<H1><title>☺ ҰБТ,IQ тестерлері,оқулықтар,программалар</title></H1>
+<meta charset="UTF-8" /> 
+<H1><title>ҰБТ,IQ тестерлері,оқулықтар,программалар</title></H1>
 <meta name="description" content="Сайттың мазмұнын ашатын бас парақша. Келесі парақшалар сайттың мазмұнына тереңірек енуге көмектеседі. " >
  <meta name="keywords" content="ТЕСТ,ОНЛАЙН,БИОЛОГИЯ,ГЕОГРАФИЯ,МАТЕМАТИКА,ФИЗИКА,ХИМИЯ,ҚАЗАҚ ТІЛІ,ҚАЗАҚ ӘДЕБИЕТІ,ҰБТ тестерлері, қазақша IQ тест">
 <META http-equiv="Content-Style-Type" content="text/css" />
@@ -18,14 +17,10 @@
     user-scalable=no" /> 
 
 
-	<script src="./Scripts/jquery-3.js"></script>
-	<script src="./Scripts/acc.js"></script>
-
-
+<script src="./Scripts/jquery.js" type="text/javascript"></script>
 	 <script src="./Scripts/swiper.min.js" type="text/javascript"></script>							   
     <link rel="stylesheet" href="./Styles/swiper.min.css">
-	 	<link rel="stylesheet" href="./Styles/acc21.css">
-		
+	 	<link rel="stylesheet" href="./Styles/acc21.css">   
 <link rel="canonical" href="https://janatestter.github.io/U/index.html" />
 
 <script type='text/javascript'>	  
@@ -38,6 +33,9 @@ function isp_big(){
 		
 		  var isMobile = false;
 		isp_big();	
+
+		   if((isMobile==true) && (screen.width <420)){
+window.location="indexM.html"
 } 
 </script >
 
@@ -50,55 +48,64 @@ function isp_big(){
 
 function pokaz(){
 		$("#olen").css("display","block");
+			$("#olen").animate({ opacity: 'show' }, "slow");
 		var offset=$("#ssr").offset();
-		   if((screen.width < 420)){
+		   if((isMobile==true) && (screen.width <420)){
 	$("#olen").css({"width":"84vw","height":"22vh","left":"0.4vw"});
 		$(".gol").css({"font-size":"10px"});
 		$(".endgol").css({"font-size":"12px"});
 } else
-	{ 
-	$("#olen").css({"width":"60vw","height":"50vh","left":"10vw","z-index":"100"});	}
+	{$("#olen").css({"width":"60vw","height":"50vh","left":"10vw"});
+	}
+	$("#olen").trigger('focus');
 };	  
-
 function komk(){
 	$("#komek").animate({ opacity: 'show' }, "slow");
 			$("#komek").css("display","block");
 	};
 
 
-			$("#kms").click(function(){
+	$(".pane").click(function(){
+	$(".pane").animate({ opacity: 'hide' }, "slow");
+	});
+	
+		$("#ssr").click(function(){
+	$(".pane").animate({ opacity: 'show' }, "slow");
+	});
+	
+			$(".kmk").click(function(){
 	$(".kmk").animate({ opacity: 'hide' }, "slow");
 	});
 </script >
 
 <script type='text/javascript'>	
       $(document).ready(function(){
-	         $(".vopr").on('pointerdown mouseover',function(e) {
-			 e.preventDefault();
-			 
+	   if(isMobile==false)
+	   {
+	         $(".vopr").mouseover(function(e) {
              var hovertext = $(this).attr("data-tooltip");
              $("#hovertitle").text(hovertext).show();
-             $("#hovertitle").css('top', e.clientY+12).css('left', e.clientX-64);
-             $("#hovertitle").css({'width':screen.width/2 -20,"font-size":"14px"});
-            		 e.preventDefault();
-					 e.stopPrepagation();
-					 }).mouseout(function(e) {	$("#hovertitle").hide();	 e.preventDefault();});
+             $("#hovertitle").css('top', e.clientY - 106).css('left', e.clientX-20);
+         }).mouseout(function() {$("#hovertitle").hide(); });
 
-  $(".OOO").on('pointerdown mouseover',function(e) {
-			 e.preventDefault();
-	pokaz();	
-}).mouseout(function(e) {	$("#olen").hide();	 e.preventDefault();});
+     $(".vopr").click(function(e) {
+	 var lct=$(this).attr("loc");
+	window.location=lct;  })		 
+		 }
+		 else{
+	         $(".vopr").mouseover(function(e) {
+             var hovertext = $(this).attr("data-tooltip");
+             $("#hovertitle").text(hovertext).show();
+             $("#hovertitle").css('top', e.clientY+12).css('left', e.clientX-50);
+             $("#hovertitle").css('width', screen.width/2 -10);
+            	}).mouseout(function() {$("#hovertitle").hide();});
 
- $(".ssyl").on('click',function(e) {alert("dubl");
-    	$("#hovertitle").toggle();
-		e.preventDefault();
-	 var lct=$(this).attr("href");
+   $(".vopr").dblclick(function(e) {
+	 var lct=$(this).attr("loc");
 	window.location=lct; 
 	$("#hovertitle").hide();
-		 e.preventDefault();
 	})
-
-	     
+	     }
 
 
 	$(".kmk .delete").click(function(){
@@ -107,6 +114,20 @@ function komk(){
  </script>
 <script type='text/javascript'> 
    $(document).ready(function(){
+   if(isMobile==false){
+ 	     $("#kms").mouseover(function(){
+	komk();}); 
+
+     $("#ssr").mouseover(function(){
+	pokaz();}); 
+		}
+		else{
+	 	     $("#kms").click(function(){
+	komk();}); 
+
+     $("#ssr").click(function(){
+	pokaz();}); 	}
+	
  document.addEventListener('click',function(e)
  {
  if(!e ||!e.target)return;
@@ -115,9 +136,6 @@ function komk(){
   eval($('#idx').text());
 		   }
        },true);
-	   if((screen.width < 420)){
-$("#macT A").css("font-size","12px");
-}
 	})	
 </script>
 
@@ -140,7 +158,7 @@ font-size:14px;
 color:brown;
 border:0px double white;
 }
-.ssyl{text-decoration:none;}
+
 .kmk{
 border:2px solid gold;
 display:block;
@@ -156,15 +174,6 @@ align:center;
 .menu A {
 	PADDING-RIGHT: 0px; DISPLAY: block; PADDING-LEFT:14px; FONT-WEIGHT: bold; PADDING-BOTTOM: 44px; WIDTH: 44px; COLOR: #000000; PADDING-TOP: 12px; TEXT-DECORATION: none
 }
-#accordeon div label {color:#00868B;}
-#accordeon div label:hover{color:IndianRed;}
-
-.acc-body{height:auto;
-   background-color:#EEE8AA;
-   color:red;
-   font-size:12px;
-}
-
 </style>
 
 <style>
@@ -260,73 +269,45 @@ LI#tab-design A{color:red; font-size:12px;font-weight:bold;  width:12px;
 <table id="naru">
 <tbody>
 <tr>
-<td style="text-align: center; vertical-align: top; width: 98vw; height: 100vh; position: fixed;top:0px;">
+<td style="text-align: center; vertical-align: top; width: 98vw; height: 100vh; position: fixed;">
 <table style="width: 98vw; vertical-align: top;">
 <tbody>
 <tr>
-<td style="width: 4vw; vertical-align: top; text-align:left;left:0px;"><H1><img src="6.gif" style="float: left; width: 12vw; height:4vh; display: inline;vertical-align: top;" />
-<img src="webstat.png" style="float: left; background: inherit; display: inline; margin: 0;width:10vw;" alt="Estimated worth website" title="Estimated worth website" />
- <span id="t0" style="font-size: 16px; color: brown; display: inline;">тобының сайты -</span>
- 
- 
-<div id="accordeon" style="top:0px;left:0px;width:90vw;height:72vh;horizontal-align:center;border:1px solid gold;overflow-y:auto;">
-      <summary class="acc-head">
-   <img class="lbls" src="./suretter/raz.png">●Кіріспе	
-		     </summary>
-      <div class="acc-body">
-<span id="t1" style="font-size:12px;color: blue; display: inline;">мектептердің, жоғарғы оқу орындарының, іс салаларының жұмыстарын компьютер саласына аударуға тағы да бір көмекші құрал болар деген оймен ашылып жатыр. Бұл бастамамыз қандай мәселермен кездесерін және де қандай нәтижеге жетерін ұақыт өте білерміз.
+<td style="width: 4vw; vertical-align: top; text-align: left;"><H1><img src="6.gif" style="float: left; width: 16vw; height: 8vh; display: inline;" />
+<br /> <img src="webstat.png" style="float: left; background: inherit; display: inline; margin: 0;" alt="Estimated worth website" title="Estimated worth website" />
+ </H1><span id="t0" style="font-size: 18px; color: brown; display: inline;">тобының сайты -</span><span id="t1" style="font-size:14px;color: blue; display: inline;">мектептердің, жоғарғы оқу орындарының, іс салаларының жұмыстарын компьютер саласына аударуға тағы да бір көмекші құрал болар деген оймен ашылып жатыр. Бұл бастамамыз қандай мәселермен кездесерін және де қандай нәтижеге жетерін ұақыт өте білерміз.
  Негізгі мақсат: қазақ азаматтарын компьютерге тартып, одан сескенбестей халге келтіру. және де, қызметімізді, бізбен бірге сауатын жетілдіруге ұмтылғандардың талаптарын орындап, барынша оларға көмек көрсету деп білеміз.
   Сонымен қатар, ҰБТға дайындық кезінде көмек ретінде машықтанар программалармен ашық жариядағы тест материалдарына орын бермекпіз.
- Осыдан бастап барлығын шолып шыққан орынды болар. Сәтті болсын ілгері басқан қадамдарыңыз.</span>
-         </div>
-      <summary class="acc-head">
-   <img class="lbls" src="./suretter/raz.png">●Біздің ерекшеліктеріміз:	
-		     </summary>
-      <div class="acc-body">
-<span id="t4" style="font-size:12px;color: blue; display: inline;">
-•Сайттағы барлық ескі нұсқалар (swf) толығымен жойылған. Барлық интерактивті тестер мен оқу материалдары қазіргі заманғы HTML5 форматында.
-<br/>• Мобильді құрылғыларға бейімділік: Тест тапсырмалары смартфондар мен планшеттерде мінсіз жұмыс істейді, тестілеу тікелей браузерде орындалады.
-<br/>• ҰБТ-ға сапалы дайындық: Порталда Математика,Қазақстан тарихы, Физика, Химия, География, Биология және Ағылшын тілі пәндерінен өзекті онлайн-тест базасы жинақталған.
+ Осыдан бастап барлығын шолып шыққан орынды болар. Сәтті болсын ілгері басқан қадамдарыңыз.
+<br/>🚀 Біздің ерекшеліктеріміз:
+<br/>• Заманауи HTML5 формат: Сайттағы барлық ескі нұсқалар (exe, swf) толығымен жойылған. Барлық интерактивті тестер мен оқу материалдары қазіргі заманғы .html форматына көшірілген.
+<br/>• Мобильді құрылғыларға бейімділік: Тест тапсырмалары смартфондар мен планшеттерде мінсіз жұмыс істейді. Ешқандай бағдарлама жүктеудің қажеті жоқ, тестілеу тікелей браузерде орындалады.
+<br/>• ҰБТ-ға сапалы дайындық: Порталда Математика (3000 сұрақ), Қазақстан тарихы (1350 сұрақ), Физика, Химия, География, Биология және Ағылшын тілі пәндерінен өзекті онлайн-тест базасы жинақталған.
 <br/>• Қазақша интерактивті IQ-тестер: Логикалық ойлау мен интеллектуалдық деңгейді тексеруге арналған 5 түрлі онлайн-тест нұсқасы (IQ_1 - IQ_5) ұсынылған. Барлығы телефонға арналған тестерлер.
-<br/>• janatestter.github.io — ҰБТ-ға дайындық және онлайн IQ-тест платформасы. Смартфондар мен планшеттерге арналған және толықтай тегін.
-<br/>• janatestter.github.io — бесплатная платформа для подготовки к ЕНТ и онлайн IQ-тестирования на казахском языке. Все тесты адаптированы для мобильных телефонов и планшетов.
-</span>
-         </div>
-      <summary class="acc-head">
-   <img class="lbls" src="./suretter/raz.png">●Қазақ Әліпбиі
-	     </summary>
-      <div class="acc-body">
-Мемлекет тіліне жанашырмын деген азамат бұл қадамымызды түсініп құптар деген үміттеміз. <br/>
-  ►<a href="https://1drv.ms/u/c/5eb30f0563b61d6f/IQBvHbZjBQ-zIIBedgAAAAAAAZ7RqIaAYrdjIzUdO6JyCwY?e=b3lrTC">Қазақ тілінің графикасын талқылайтындарға мынаны көрген жөн.</a></b><a href="./VBA/VBA_7.html" title="Бұл саған керек болар!">Қазақ аліппесі бойнша тізімдерді реттеу қолдаңбасы.</a>
-   </div>
-     <summary class="acc-head">
-   <img class="lbls" src="./suretter/raz.png">●Негізгі сілтемелер
-	     </summary>
-      <div class="acc-body" tabindex="-1">
-<div id="t3" style="border:2px solid green;height:24vh;left:0px;" colspan="2" align="center">
-<a id="ta1" class="ssyl" href="http://a2a777.somee.com/Ten.aspx">●</a> <img class="vopr"  src="./suretter/AA.png" data-tooltip="ҰБТ: барлық пәндердің тесттері" /> 
-<a id="ta2" class="ssyl" href="./onush.html">●</a><img class="vopr" src="./suretter/T.gif" data-tooltip="ҰБТ тестерлерін табатын жер" />
-<a id="ta3" class="ssyl" href="http://a2a777.somee.com/index.html" >●</a><img class="vopr" src="./suretter/Ar.gif" data-tooltip="Мұғалімдерге керек құралдар" />
-<span id="ssr"  class="OOO"  style="color: brown; display:block;font-size:16px;"><br/>Махамбет өлені</span>
-<br/><br/>
-<div id="klet" style="left:5vw;border:1px solid gold; border-radius:4px; background-color: gold; position: absolute;height:4vh; background: url('./suretter/10.gif') no-repeat; width:85vw; text-align: left;">
+<br/>• janatestter.github.io — ҰБТ-ға дайындық және онлайн IQ-тест платформасы. Барлық тестер заманауи .html форматында, смартфондар мен планшеттерге арналған және толықтай тегін.
+<br/>• janatestter.github.io — бесплатная платформа для подготовки к ЕНТ и онлайн IQ-тестирования на казахском языке. Все тесты переведены в формат .html и адаптированы для мобильных телефонов и планшетов.
+<br/>• janatestter.github.io — free UNT preparation and online IQ testing platform in Kazakh. All tests are in modern .html format, fully responsive for smartphones and tablets.
+<br/>Мемлекет тіліне жанашырмын деген азамат бұл қадамымызды түсініп құптар деген үміттеміз. <br/>
+<H2>  ►  <b><a href="https://1drv.ms/u/c/5eb30f0563b61d6f/IQBvHbZjBQ-zIIBedgAAAAAAAZ7RqIaAYrdjIzUdO6JyCwY?e=b3lrTC">Қазақ тілінің графикасын талқылайтындарға мынаны көрген жөн.</a></b>    <i><a href="./VBA/VBA_7.html" title="Бұл саған керек болар!">Қазақ аліппесі бойнша тізімдерді реттеу қолдаңбасы.</a></i></H2></span></td>
+</tr>
+<tr>
+<td id="t3" style="border: 0px solid green;" colspan="2" align="center"><a id="ta1"></a><img class="vopr" loc="http://a2a777.somee.com/Ten.aspx" src="./suretter/AA.png" data-tooltip="ҰБТ: барлық пәндердің тесттері" />         <a id="ta2"></a><img class="vopr" loc="./onush.html" src="./suretter/T.gif" data-tooltip="ҰБТ тестерлерін табатын жер" />        <a id="ta3"></a><img class="vopr" loc="http://a2a777.somee.com/index.html" src="./suretter/Ar.gif" data-tooltip="Мұғалімдерге керек құралдар" />
+<span id="ssr" style="color: brown; display:inline-table;font-size:12px;">Махамбет өлені</span>
+</td>
+</tr>
+<tr style="width: 98vw; text-align: center;">
+<td id="klet" style="border: 0px solid gold; border-radius: 4px; background-color: gold; position: absolute; background: url('./suretter/10.gif') no-repeat; width:92vw; text-align: left;">
 <div id="tab-links" style="width: 47vw; left: 1vw;">
 <ul class="menu" id="men">
 <li id="tab-xhtml" style="background: url('./suretter/bas.gif') no-repeat;"><a id="mn1" href="dva.html">Негізгі</a></li>
-<li id="tab-html1" style="background: url('./suretter/progr0.gif') no-repeat;"><a id="mn2" href="Tort.html">Программалар</a></li>
+<li id="tab-html1" style="background: url('./suretter/progr0.gif') no-repeat;"><a id="mn2" href="onush.html">Программалар</a></li>
 <li id="tab-css" style="background: url('./suretter/ent.gif') no-repeat;"><a id="mn3" href="bes.html">ҰБТ</a></li>
 <li id="tab-html" style="background: url('./suretter/testry.gif') no-repeat;"><a id="mn4" href="./games/IQ_K.html">IQ-тест</a></li>
 <li id="tab-design" style="background: url('./suretter/novo.gif') no-repeat;"><a id="mn5" href="./VBA/VBA_0.html">VBA</a></li>
 </ul>
 </div>
-  </div>
-  </div>
-</div>
- 	  
- 
-
+</td>
 </tr>
-
 </tbody>
 </table>
 </td>
@@ -353,29 +334,32 @@ document.write("</div>");
  document.write("<div class='swiper-slide'>");
 			}
 </script>
-<div align="center" id="tizim" style="width:50vw; position: absolute; top:0vh; font-size: 14px; height:48vh; left:0vw; text-align: left; border: 1px solid DarkKhaki; background-image: inherit; border-collapse: collapse;"><a id="u22" href="./OlFlashter/P_Pav.html">ЕНТ: История РК<br /></a> <a id="u23" href="./OlFlashter/PavEGB.html">ЕНТ: Тесты Павлодара<br /></a> <a id="u122" href="./OlFlashter/Engl3TH.html">ЕНТ: Английский язык<br /></a> <a id="u123" href="./FIMA/math811.html">ҰБТ:МАТЕMАТИКА<br /></a> <a id="u222" href="./FIMA/Phyz812.html">ҰБТ: ФИЗИКА<br /></a> <a id="u322" href="./FIMA/Chem1050.html">ҰБТ: ХИМИЯ<br /></a> <a id="u223" href="./OlFlashter/Geo3TH.html">ҰБТ: ГЕОГРАФИЯ<br /></a> <a id="u222" href="./OlFlashter/Bio3TH.html">ҰБТ: БИОЛОГИЯ<br /></a> <a id="u223" href="./OlFlashter/WorldHi3TH.html">ҰБТ: ДҮНИЕ ЖҮЗІ ТАРИХЫ<br /></a> <a id="u222" href="./OlFlashter/KzHist3TH.html">ҰБТ: ҚАЗАҚСТАН ТАРИХЫ<br /></a> <a id="u223" href="./OlFlashter/KzLng3TH.html">ҰБТ: ҚАЗАҚ ТІЛІ<br /></a> <a id="u222" href="./OlFlashter/KzLit3TH.html">ҰБТ: ҚАЗАҚ ӘДЕБИЕТІ<br /></a></div>
-<div id="macT" colspan="3" style="position: absolute;width:40vw;top:0vh;left:50vw;height:44vh;font-size:12px;color:navy; text-align: left;display:inline-block;border:0px solid DarkKhaki; ">
-Құжат өндеуде кең орын тапқан Excel, Word программалары да оқу үрдісінде қажет болар деп, бірнеше қолдаңба ұсынамыз.<A href="./VBA/VBA_7_Macros.html"> Оларды осы жерді басып табасыз.</a>
-
-</div>
-<div style="position:absolute;top:44vh;left:70vw;width:2vw;height:2vh;display:block;">
-<img id="kms"  tabindex="-1" onmouseover=komk();   src="./suretter/komek.gif" style="width:36px;height:36px;left:0px;top:0px;" /></div>
-
-<div id="ekitab" align="left" style="position:absolute;left:0vw;width:90vw;top:52vh;font-size:14px; border:1px solid DarkKhaki; background-image: inherit; border-collapse: collapse;">
+<div align="center" id="tizim" style="width: auto; position: absolute; top: 2vh; font-size: 14px; height: 48vh; left: 10vw; text-align: left; border: 1px solid DarkKhaki; background-image: inherit; border-collapse: collapse;"><a id="u22" href="./OlFlashter/P_Pav.html">ЕНТ: История РК<br /></a> <a id="u23" href="./OlFlashter/PavEGB.html">ЕНТ: Тесты Павлодара<br /></a> <a id="u122" href="./OlFlashter/Engl3TH.html">ЕНТ: Английский язык<br /></a> <a id="u123" href="./FIMA/math811.html">ҰБТ:МАТЕMАТИКА<br /></a> <a id="u222" href="./FIMA/Phyz812.html">ҰБТ: ФИЗИКА<br /></a> <a id="u322" href="./FIMA/Chem1050.html">ҰБТ: ХИМИЯ<br /></a> <a id="u223" href="./OlFlashter/Geo3TH.html">ҰБТ: ГЕОГРАФИЯ<br /></a> <a id="u222" href="./OlFlashter/Bio3TH.html">ҰБТ: БИОЛОГИЯ<br /></a> <a id="u223" href="./OlFlashter/WorldHi3TH.html">ҰБТ: ДҮНИЕ ЖҮЗІ ТАРИХЫ<br /></a> <a id="u222" href="./OlFlashter/KzHist3TH.html">ҰБТ: ҚАЗАҚСТАН ТАРИХЫ<br /></a> <a id="u223" href="./OlFlashter/KzLng3TH.html">ҰБТ: ҚАЗАҚ ТІЛІ<br /></a> <a id="u222" href="./OlFlashter/KzLit3TH.html">ҰБТ: ҚАЗАҚ ӘДЕБИЕТІ<br /></a></div>
+<div style="left:3vw;position: absolute; top:2vh;width:50%;"><img id="kms" src="./suretter/komek.gif" /><div>
+<table id="ekitab" align="center" style="width:90vw; position:absolute; top: 50vh; font-size: 14px; border: 0px solid DarkKhaki; background-image: inherit; border-collapse: collapse;">
+<tbody>
+<tr>
+<td colspan="3" style="width: 7vw; position: relative; text-align: center;">
+Құжат өндеуде кең орын тапқан Excel, Word программалары да оқу үрдісінде қажет болар деп, бірнеше қолдаңба ұсынамыз. Оларды мына жерден табасыз:
+<A>./VBA/VBA_7_Macros.html</a>
+</td>
+</tr>
+<tr>
 <script type="text/javascript">
 if(Math.min(screen.width,screen.height)>=720){
-document.write('<br/><span class="uia" id="u1" height=10px valign="top" style="width:20vw;left:0vw;top:52vh;" align=center><A href="https://1drv.ms/u/c/5eb30f0563b61d6f/IQCPhFFvBvykSY1DU6-6jS6NASiownLd7UfvFbDvb_2HRok?e=EohaYn">Жалпы тестерлер</a></span>');
+document.write('<td class="uia" id="u1" height=10px valign="top" style="width:20vw;" align=center><A href="https://1drv.ms/u/c/5eb30f0563b61d6f/IQCPhFFvBvykSY1DU6-6jS6NASiownLd7UfvFbDvb_2HRok?e=EohaYn">Жалпы тестерлер</a></td>');
 	}
 </script>
-&nbsp;&nbsp;&nbsp;<span valign="top" class="uia" id="u2" style="width:51vw;" align="center"><a id="u25" href="http://a2a777.somee.com/RusEGB.aspx">ЕНТ: Тесты Павлодара (for mobile)</a></span>
-&nbsp;&nbsp;&nbsp;<span class="uia" id="u3" height="10px" valign="top" style="width:46vw; text-align: center;"><a href="./onush.html">Математика қазақша 3000 сұрақ </a></span>
-<br/><br/>
-&nbsp;&nbsp;&nbsp;<span align="center">IQ тексерем десең:     <a class="btn1" href="http://a2a777.somee.com/IQ_R.aspx">IQ_1</a>      <a class="btn1" href="http://a2a777.somee.com/IQ_L.aspx">IQ_2</a>       <a class="btn1" href="http://a2a777.somee.com/IQ_T1.aspx">IQ_3</a>       <a class="btn1" href="http://a2a777.somee.com/IQ_T4.aspx">IQ_4</a>       <a class="btn1" href="http://a2a777.somee.com/IQ_U.aspx">IQ_5</a>       <a class="btn1" href="./FIMA/IQ_R40.html">Асықсаң мында бас</a></span>
-</div>
-
+<td valign="top" class="uia" id="u2" style="width: 51vw;" align="center"><a id="u25" href="http://a2a777.somee.com/RusEGB.aspx">ЕНТ: Тесты Павлодара (for mobile)</a></td>
+<td class="uia" id="u3" height="10px" valign="top" style="width: 46vw; text-align: center;"><a href="./onush.html">Математика қазақша, және Математикадан 3000 сұрақ </a></td>
+</tr>
+<tr>
+<td colspan="3" align="center">IQ тексерем десең:     <a class="btn1" href="http://a2a777.somee.com/IQ_R.aspx">IQ_1</a>      <a class="btn1" href="http://a2a777.somee.com/IQ_L.aspx">IQ_2</a>       <a class="btn1" href="http://a2a777.somee.com/IQ_T1.aspx">IQ_3</a>       <a class="btn1" href="http://a2a777.somee.com/IQ_T4.aspx">IQ_4</a>       <a class="btn1" href="http://a2a777.somee.com/IQ_U.aspx">IQ_5</a>       <a class="btn1" href="./FIMA/IQ_R40.html">Асықсаң мында бас</a></td>
+</tr>
+</tbody>
+</table>
 <div id="komek" onclick="skryt();" style="overflow: auto; display: none;">
-<table id="tipA" align="center" style="background-image: url('bckg4.gif'); height:72vh;border:1px solid white;width:95.7vw;">
-<caption style="background-color: lightblue; color: brown; width: inherit; border: 0px solid white; font-size: 14px;"><img class="delete" alt="Жою" src="index.files/btn-delete.gif" align="left" width="20px" height="20px" valign="middle" style="display: block;" /> Ескерту!!<img align="right" src="./suretter/A2Ak.gif" width="20px" height="20px" valign="middle" style="display: inline;" /></caption>
+<table id="tipA" align="center" style="background-image: url('bckg4.gif'); height:72vh;"><caption style="background-color: lightblue; color: brown; width: inherit; border: 0px solid white; font-size: 14px;"><img class="delete" alt="Жою" src="index.files/btn-delete.gif" align="left" width="20px" height="20px" valign="middle" style="display: block;" /> Ескерту!!<img align="right" src="./suretter/A2Ak.gif" width="20px" height="20px" valign="middle" style="display: inline;" /></caption>
 <tbody>
 <tr>
 <td valign="top"><img src="./suretter/vosk.gif" /></td>
@@ -429,6 +413,101 @@ document.write('<br/><span class="uia" id="u1" height=10px valign="top" style="w
     </script>
 </p>
 
+
+
+<div id="san" style="display: none;">
+        <!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+    (function (m, e, t, r, i, k, a) {
+        m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+        k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+    })
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(99545770, "init", {
+        clickmap: true,
+        trackLinks: true,
+        accurateTrackBounce: true
+    });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/99545770" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+ 
+        <!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+    (function (m, e, t, r, i, k, a) {
+        m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+        k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+    })
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(103496518, "init", {
+        clickmap: true,
+        trackLinks: true,
+        accurateTrackBounce: true
+    });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/103496518" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function (d, w, c) {
+        (w[c] = w[c] || []).push(function() {
+            try {
+                w.yaCounter10909876 = new Ya.Metrika({id:10909876, enableAll: true});
+            } catch(e) {}
+        });
+    
+        var n = d.getElementsByTagName("script")[0],
+            s = d.createElement("script"),
+            f = function () { n.parentNode.insertBefore(s, n); };
+        s.type = "text/javascript";
+        s.async = true;
+        s.src = (d.location.protocol == "https:" ? "https:" : "http:") + "//mc.yandex.ru/metrika/watch.js";
+
+        if (w.opera == "[object Opera]") {
+            d.addEventListener("DOMContentLoaded", f);
+        } else { f(); }
+    })(document, window, "yandex_metrika_callbacks");
+</script>
+<noscript><div><img src="//mc.yandex.ru/watch/10909876" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function (d, w, c) {
+        (w[c] = w[c] || []).push(function() {
+            try {
+                w.yaCounter21623668 = new Ya.Metrika({id:21623668,
+                    clickmap:true,
+                    trackLinks:true,
+                    accurateTrackBounce:true});
+            } catch(e) { }
+        });
+
+        var n = d.getElementsByTagName("script")[0],
+            s = d.createElement("script"),
+            f = function () { n.parentNode.insertBefore(s, n); };
+        s.type = "text/javascript";
+        s.async = true;
+        s.src = (d.location.protocol == "https:" ? "https:" : "http:") + "//mc.yandex.ru/metrika/watch.js";
+
+        if (w.opera == "[object Opera]") {
+            d.addEventListener("DOMContentLoaded", f, false);
+        } else { f(); }
+    })(document, window, "yandex_metrika_callbacks");
+</script>
+<noscript><div><img src="//mc.yandex.ru/watch/21623668" style="position:absolute; left:-9999px;" alt="" />
+</div></noscript>
+<!-- /Yandex.Metrika counter -->
+ </div>
 
 
     </body>
