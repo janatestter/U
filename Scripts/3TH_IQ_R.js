@@ -13,7 +13,7 @@ var durys,
 	ota,
 	otb,
 	nzap,
-	 zipUrl="https://janatestter.github.io/U/FIMA/IQ_sur/IQ_surV.zip",
+	 zipUrl="https://janatestter.github.io/U/IQ_sur/IQ_surV.zip",
     tFN,
     isMobile = !1;
 	
@@ -254,7 +254,7 @@ function kerek(){vh
 
 
 function roden(){
- 	fetch("https://janatestter.github.io/U/FIMA/IQ_sur/dummon3.txt" )
+ 	fetch("https://janatestter.github.io/U/IQ_sur/dummon3.txt" )
 	.then((resp) => resp.text())
 	.then(data => { const kart = data;
 //$("#liter").attr("src","data:image/gif;base64,"+kart);$("#maimyl").css('height','13vh');
