@@ -208,7 +208,7 @@ function zzz(nzap){
 	 var ggg;
  var pdstr;
  var rr;
-	fetch("../FIMA/IQ_sur/zzz.txt" )
+	fetch("https://janatestter.github.io/U/IQ_sur/zzz.txt" )
 	.then((resp) => resp.text())
 	.then(data => { const zz = data;
 	   if (zz.indexOf('\r\n') > -1){var ggg = zz.split('\r\n');
@@ -271,7 +271,7 @@ $("#maimyl").css({'width':'auto','height':'13vh','float':'left','margin':'0 15px
 }
 
 function natige(){
- 	fetch("../FIMA/IQ_sur/REZT.txt" )
+ 	fetch("https://janatestter.github.io/U/IQ_sur/REZT.txt" )
 	.then((resp) => resp.text())
 	.then(data => { const kart = data;
 $("#liter").attr("src","data:image/gif;base64,"+kart);
