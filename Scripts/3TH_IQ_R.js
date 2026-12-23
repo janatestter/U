@@ -13,7 +13,7 @@ var durys,
 	ota,
 	otb,
 	nzap,
-	 zipUrl="../FIMA/IQ_sur/IQ_surV.zip",
+	 zipUrl="https://janatestter.github.io/U/FIMA/IQ_sur/IQ_surV.zip",
     tFN,
     isMobile = !1;
 	
