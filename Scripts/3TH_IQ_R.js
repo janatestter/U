@@ -254,7 +254,7 @@ function kerek(){vh
 
 
 function roden(){
- 	fetch("../FIMA/IQ_sur/dummon3.txt" )
+ 	fetch("https://janatestter.github.io/U/FIMA/IQ_sur/dummon3.txt" )
 	.then((resp) => resp.text())
 	.then(data => { const kart = data;
 //$("#liter").attr("src","data:image/gif;base64,"+kart);$("#maimyl").css('height','13vh');
