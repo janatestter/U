@@ -1,0 +1,315 @@
+﻿﻿ <!DOCTYPE html>
+ <html>
+<head>
+<meta http-equiv="Content-Type" content="text/html, charset=UTF-8" />
+ <meta name="keywords" content="математика,оқу үрдісі,есептер,алгебра,геометрия,функция,теңдік,шешімдер" />
+ <meta name="description" content="Соңғы кездерде адамдардың интеллектуалдық қабілеттерін сынап-өлшеу үшін арнайы программалар қолданылып жүр. Біз де, сол тенденцияны ескере отырып, кішіқұрым программа жасап, оны ортаға ұсынудамыз. IQ-тестері әр адамға пайдалы деп ойлаймыз. Өзінің білім деңгейі мен ойлану қабілеттерін білген әр кісіге маңызды білім деп есептейміз. Шет елдерде бұндай тесттен өту көп жағдайларда міндет болып саналады." />
+ <meta name="yandex-verification" content="b6342b656746330a" /> 
+  <meta name="google-site-verification" content="5hjGpOn2Z0sJOXHTZkZTbKN5ZCpV0RJNbbpj9yLz1CY" />
+ <meta name="document-state" content="Dynamic" />
+<meta name="resource-type" content="document" />
+<meta name="robots" content="all" />
+    
+    <meta name="viewport" content="initial-scale=1.0,
+    minimum-scale=1.0,
+    width=device-width,
+    height=device-height,
+    user-scalable=no"> 
+<title>IQ ОНЛАЙН ТЕСТ</title>
+	
+<script src="jquery.min.js"></script>
+	<script src="../Scripts/acc.js"></script>
+		<script src="../Scripts/3TH_IQ_R.js"></script>
+ 		<script src="../Scripts/jszip.js"></script>
+<style>
+ #bod
+      {width:98.4vw;
+       height:80vh;
+       background-color:DarkKhaki;
+       position:fixed;
+	   border:0px solid blue;
+	   vertical-align:top;
+	   top:0;
+      }
+	  .mu{
+	 width:20px; 
+	 top:2px;
+	 border:1px solid beige;
+	display:block;	
+	vertical-align:middle;
+	position:fixed;
+	font-size:16px;
+	vertical-align:middle;
+	}
+.otd{position:fixed;top:38px;}
+.overlay-text{
+position:absolute;
+bottom:80%;
+left:30%;
+color:red;
+
+padding:10px;
+}
+
+#zgl{position:fixed;top:0vh;height:32px;
+border:1px solid beige; }
+     #syrt{width:98.8vw;
+	 height:80vh;
+	       overflow:hidden;
+		   position:absolute;
+		   top:0px;
+           vertical-align:top;
+		   align:center;
+     }
+.rm{height:2vh;}
+
+table,td, tr {margin:0;padding:0;}
+
+.nav nav--red{
+    display:inline;
+ }
+
+.nav__list {
+    margin: 0;
+    padding: 0;
+        marker:none;
+        display:flexbox;
+}
+.nav__gol {
+    border-style: solid;
+    border-width: 0 0 1px;
+    background-color:moccasin;
+     marker:inherit;
+     display:block;
+}
+
+.nav__list a {
+    padding:0;   /*.75em 1.5em;*/
+    transition: all .25s ease-in-out;
+}
+.nav__list__item {
+    border-style: solid;
+    border-width: 0 0 1px;
+}
+.nav__list__item,
+.nav__list__item a {
+    display: block;
+}
+
+   #Tabl{
+     height:auto;
+	 width:auto;
+   background-color:DarkKhaki;
+                 border:0px solid red;
+    }
+
+            .kopsur
+   {width:98.1vw;
+background-color: #EEE9BF; 
+border:0px double cyan;
+display:block;
+text-align:center;
+height:80vh;
+   } 
+
+           .Btn2 {
+	-moz-box-shadow: 0px 0px 0px -37px #3dc21b;
+	-webkit-box-shadow: 0px 0px 0px -37px #3dc21b;
+	box-shadow: 0px 0px 0px -37px #3dc21b;
+	background-color:LightGray;
+	-moz-border-radius:33px;
+	-webkit-border-radius:33px;
+	border-radius:33px;
+	border:1px solid #B22222;
+	behavior: url("../Styles/PIE.htc");
+	display:inline-block;
+	cursor:pointer;
+	color:fuchsia;
+	font-weight:bold;
+	font-family:Times New Roman;
+	font-size:14px;
+	font-style:italic;
+	padding:6px 11px;
+	text-decoration:none;
+	text-shadow:-8px 1px 12px #2c2866;
+	z-index:90;
+	text-align:center;
+	height:28px;
+	vertical-align:middle;
+}
+.Btn2:hover {
+	background-color:yellow;  //#dbcb7d;
+}
+.Btn2:active {
+	position:relative;
+	top:1px;
+}
+#tupo{
+font-size:13pt;
+color:black;
+font-family:Times New Roman;
+border-collapse:collapse;
+}
+ </style>
+ <style>
+a {color:navy;}
+a:hover{color:magenta;}
+
+ #hovertitle {
+		position: absolute;
+	top:4px;
+	left:auto;
+	font-size: 0.8em;
+	padding: 3px;
+	color:navy;
+	border: 2px solid #9e9e9e;
+	border-radius: 8px;
+	display:none;
+} 
+#liter{
+width:140px;
+height:140px;
+background-color:White;
+}
+#vaty{color:navy;line-height:auto;vertical-align:middle;}
+</style>
+  	<script type="text/javascript">
+
+	var oo;
+
+	ketu="IQ_R";
+	var dlS;
+	dlS=30;
+	var mm =[40];
+	var fily=["MM_1.txt"];
+	var pany=["IQ"];
+
+
+</script>
+
+<script>	
+if(screen.height<570){ 
+var p = $("#nvg");   
+var offset = p.offset();
+p.css('top','60vh');
+}
+
+roden();
+
+ document.addEventListener('click',function(e)
+ {
+ if(!e ||!e.target)return;
+ var li=e.target.closest('.Btn2');
+ if(li){
+  eval($('#iq40').text());
+	   }
+       },true);
+ </script>
+ 
+ <base target="content">
+
+</head>
+
+<body id="bod" >
+       <form id="form1">
+<table class="zgl" id="zgl" style="border-collapse:collapse; table-layout:fixed;width:100vw;display:block;background-color:MediumSeaGreen;">
+	<tr valign="top" style="height:34px;"><td id="lbl" style="width:3vw;background-color:MediumSeaGreen; color:white;vertical-align:middle;height:32px;">Ә2А</td>
+						<td id="TableCell2" colspan="1" style="width:97vw; background-color:MediumSeaGreen; text-align:center; color:White;">
+		<div id="mur" style="width:auto;height:28px;display:block;">
+		<span id="vaty" style="border:1px solid gold;position:absolute;text-align:left;"></span>
+		<span id="mu1" class="mu"  style="color:blue;"></span>
+     <span id="mu2" class="mu" style="color:navy;"></span>
+	  <span id="mu3"  class="mu" style="color:blue;"></span><span id="mu4" class="mu"  style="color:navy;"></span>
+	  </div>
+	<span style="display:block;height:20px;vertical-align:middle;top:3px;left:90vw;position:fixed;top:6px;">
+<img src="data:image/gif;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACx
+jwv8YQUAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAF5SURBVFhHxZILjoQwDEPn6ByNm7F1FlfG29CW
+op2RnugniR8jPuV3fJnPse/712gKbK2zbful3F0oZ1pXJlb0PCMVqIEnXhN1uEPtWa/hpNWn5AIk
+CQcUqGupHZW4F7gJJ1qjPesCA+EEtQH6zl6G9+akAn7WQwWwp4DXOa8JAEpgPRIOmgJPKe8cz9Fw
+8IoAgj2c+x6vCeDpb977AMGygIYrOJsS4Bc8CwQ8HMQHeeKhSlfAGxwIED3Dc0RiWQCohIf7He9r
+bxVAg4WPCGTDKeAS2gseC/gwDcAsnqsAz5RHAq2BPNNwQAGu9Q5UAbAiQFpvjHW8YFcARSbgTRyu
+AYS1WgMYTrTnIgBmBIDeZTVTAsAl/N4DokcG+73XcB/rlgC4SLh1Mlz3rTrC+6jJBACGZhKAwxju
+90SDfd6tAAkRwgHnkMt+EsweEriDb9KjKVvOlgRGw8kfgcL/CjT+hccCMWxSALwi8DQcLAkwWGnV
+ZUTPReBz/AAnqAwh0Mov5wAAAABJRU5ErkJggg==
+" id="znk" alt="" style="width:20px;height:20px;position:fixed;" /></span>   
+	
+&nbsp;  <input type="hidden" name="aty" id="aty" value="1" /></td>
+	
+<input type="button" value="Үзу" id="uzu" class="Btn2" style="color:brown;display:none;top:4px;position:fixed;" />
+ </tr></table>
+        <table  class="otd" id="Tabl"  style="z-index:98.8;border:1px solid khaki;border-collapse:collapse;text-align:center;width:100vw;height:auto;margin:auto;left:0;">
+  <tr class="rm" id="rsur" style="border:2px solid red;text-align:center;"><td colspan="3" style="border:2px solid green;text-align:center;">
+ <div id="dubler" ></div>
+ 
+ <div id='container' style="position:relative;display:inline-block;">
+ <img id="liter" src="" style="width:56vw;height:auto;border:1px solid green;display:block;" />
+ <svg id="svgL" style="position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;display:none; ">
+ <line id="svgLine" x1="20%" y1="0%" x2="70%" y2="0%" stroke="red" stroke-width="1" /> 
+ </svg>
+ </div>
+  <div id="more" style="display:inline;align:center;">
+         <p  id='soob' style='color:#8B1A1A; text-align:center;font-size:14px;'>Тест алдында <A href='http://a2a777.somee.com/IQ_R.aspx'> IQ-іңді </a>байқап ал!!</p>
+     <div align="center">
+      <nav class='nav nav--red' id='ttt' title='Қосымша тестілерді байқау' 
+	  style='font-size:12px;border:2px double gold; width:26vw;background-color:inherit;'><ul class='nav__list'><li class='nav__gol'>БАСҚА ТЕСТІЛЕР</li><li class='nav__list__item'><a href='http://www.a2a777.somee.com/IQ_T1.aspx'> 1-ші балама</a></li><li class='nav__list__item'><a href='http://www.a2a777.somee.com/IQ_T4.aspx'> 2-ші балама</a</li><li class='nav__list__item'><a href='http://www.a2a777.somee.com/IQ_L.aspx'> 3-ші балама</a></li><li class='nav__list__item'><a href='http://www.a2a777.somee.com/IQ_U.aspx'> 4-ші балама</a></li></ul></nav>
+</div> 
+  </td></tr>
+ </td></tr></table>
+ 
+	  <center>
+  <table  class="otd" id="gltab" align="center" bgcolor="#EEEEE0" style=" border:1px solid beige;width:99vw;margin:0;display:none;"><tr><td>
+<div  class="otdD" id="tupo" style="background-color:LightCyan; 
+display:none;text-align:left; height:64vh;overflow:scroll;border:1px solid red;width:96vw"></div>
+
+<textarea   id="tupoT" style="font-size:14px;background-color:PowderBlue;position:absolute;top:0vh; 
+display:none;text-align:left; height:70vh;overflow:scroll;border:3px solid red;width:96vw">
+</textarea>
+
+
+						<table  id='ishek' style='height:67vh;width:94vw;border:1px solid red;display:none;border-collapse:collapse;'><TR>
+						<TD class='surka' id="sura" style='font-weight:normal;font-style:normal;color:#B22222;font-size:1.1em;'>
+					<img id="surt" style="border:1px solid lavender;display:block;text-align:center;margin:auto;width:95.6vw;height:68vh;" />	
+						</TD></TR>
+					</table></td>
+					</tr><tr>
+			<td id="Crbu" colspan="3" style="background-color:#DCDCDC; height:36px; width:94vw;border:2px solid beige; height:8vh;">
+						<table id="rblT" style="width:94.0vw; height:8vh;text-align:center;margin:auto;">
+							<tr>
+								<td  id="kosa">
+						  <div id="dop" style="border:3px solid red;width:94.0vw; height:8vh;;text-align:center;margin:auto;"><span id="dtxt"></span>
+  <fieldset id="fldst">
+  <div id="kos"></div>
+  </fieldset>
+  </div>
+	</td> </tr>	</table></td>
+					</tr>
+			<br><td style="border:2px solid beige;">
+		<table id="alker" style="width:98.8vw;background:#E8E8E8;
+		display:none;top:83vh;">
+					<tr>
+						<td valign="middle" align="left" style="height:36px;width:20%;"><input class="Btn2" type="button" name="keri" value="&lt;" id="keri" /></td>
+						<td valign="middle" align="center"></td>
+						<td id="TableCell5" valign="middle" align="center"></td>
+						<td valign="middle" align="center" style="width:20%;"><input class="Btn2" type="button" name="alga" value=">" id="alga" /></td>
+					</tr>
+				</table>
+				</td></tr>
+					</table>	
+	
+ 
+        <input id="hf1" type="hidden" value="333" />
+        <input id="hf0" type="hidden" />
+         <input id="hf" type="hidden" />
+
+</center>
+
+  <div id="nvg" align=center style="position:fixed;top:74.5vh;width:98.2vw;background-color:inherit;height:48px;z-index:999;">
+ <input type="button" id="pusk"  value="ТЕСТ" onmouseup="$('#nvg').css('top','74.5vh')";
+ style="position:absolute;left:2vw;width:16vw;height:7vh; background-color:inherit;border:2px solid navy;color:brown;display:inline-block;z-index:999;"/>
+<input id="tup" type="button"  value="Сайт басына" onmouseup="$('#nvg').css('top','74.5vh')"; style="position:absolute;width:24vw;height:7vh; display:none;
+background-color:inherit;border:2px solid navy;color:brown;z-index:999;"/>
+</div>
+</form>
+
+ </body> 
+</html>
