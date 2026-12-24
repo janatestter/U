@@ -290,7 +290,7 @@ function moveSvgLine(){
 	alert(ota);
 	
 	
-	if(isMobile == true){oo=(81-ota*1.136)+"%";} else {oo=(88-ota*1.41)+"%";}
+	if(isMobile == true){oo=(80.5-ota*1.136)+"%";} else {oo=(80-ota*1.41)+"%";}
 $('#svgLine').attr({'y1':oo, 'y2':oo});
 
 $('.overlay-text').empty(); 
