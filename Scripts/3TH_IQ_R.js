@@ -285,7 +285,11 @@ function moveSvgLine(){
 if (ota != 0){
 	$('#svgL').css('display','block');
 	var oo;
-	if(isMobile == true){oo=(90-0.5-ota*1.714)+"%";} else {oo=(89.7-1-ota*1.70)+"%";}
+	
+	alert(ota);
+	
+	
+	if(isMobile == true){oo=(90-6.856-ota*1.714)+"%";} else {oo=(89.7-6.8-ota*1.70)+"%";}
 $('#svgLine').attr({'y1':oo, 'y2':oo});
 
 $('.overlay-text').empty(); 
