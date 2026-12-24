@@ -120,7 +120,7 @@ $('#mu4').css('left',(isMobile == true)?'73vw':'67vw');
 
 
 $('#vaty').css('width',(isMobile == true)?'46vw':'44vw');
-$('#vaty').css('height',(isMobile == true)?'46px':'46px');
+$('#vaty').css('height',(isMobile == true)?'42px':'42px');
 
     //    1 == isMobile && ketu && (window.location = "http://www.a2a777.somee.com/" + ketu + ".aspx"),
   
