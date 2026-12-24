@@ -289,7 +289,7 @@ if (ota != 0){
 	alert(ota);
 	
 	
-	if(isMobile == true){oo=(90-6.856-ota*1.142)+"%";} else {oo=(89.7-6.8-ota*1.41)+"%";}
+	if(isMobile == true){oo=(80-ota*1.142)+"%";} else {oo=(89.7-6.8-ota*1.41)+"%";}
 $('#svgLine').attr({'y1':oo, 'y2':oo});
 
 $('.overlay-text').empty(); 
