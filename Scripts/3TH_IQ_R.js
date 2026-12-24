@@ -282,14 +282,15 @@ $("#dubler").css('display','none');
 }
 
 function moveSvgLine(){
-if (ota != 0){
+//if (ota != 0)
+{
 	$('#svgL').css('display','block');
 	var oo;
 	
 	alert(ota);
 	
 	
-	if(isMobile == true){oo=(80-ota*1.142)+"%";} else {oo=(89.7-6.8-ota*1.41)+"%";}
+	if(isMobile == true){oo=(80-ota*1.136)+"%";} else {oo=(89.7-6.8-ota*1.41)+"%";}
 $('#svgLine').attr({'y1':oo, 'y2':oo});
 
 $('.overlay-text').empty(); 
