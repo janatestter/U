@@ -282,6 +282,7 @@ $("#dubler").css('display','none');
 }
 
 function moveSvgLine(){
+	$('#svgLine').attr({'y1':0, 'y2':0});
 if (ota != 0)
 {
 	$('#svgL').css('display','block');
