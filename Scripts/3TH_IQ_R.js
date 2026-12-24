@@ -242,7 +242,7 @@ $("#dtxt").text(("-1,-6,-8,-12,-14,-15,-19,-20,-24,-27,-30,-37,-40,".indexOf("-"
 
 
 function kerek(){vh
-	fetch("../FIMA/kerekter.txt" )
+	fetch("https://janatestter.github.io/U/FIMA/kerekter.txt" )
 	.then((resp) => resp.text())
 	.then(data => { const kerek = data;
 //	alert(kerek);
@@ -282,15 +282,11 @@ $("#dubler").css('display','none');
 }
 
 function moveSvgLine(){
-//if (ota != 0)
+if (ota != 0)
 {
 	$('#svgL').css('display','block');
 	var oo;
-	ota=0;
-	alert(ota);
-	
-	
-	if(isMobile == true){oo=(80.5-ota*1.268)+"%";} else {oo=(80-ota*1.256)+"%";}
+		if(isMobile == true){oo=(80.5-ota*1.268)+"%";} else {oo=(80-ota*1.256)+"%";}
 $('#svgLine').attr({'y1':oo, 'y2':oo});
 
 $('.overlay-text').empty(); 
