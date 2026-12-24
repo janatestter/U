@@ -286,7 +286,7 @@ function moveSvgLine(){
 {
 	$('#svgL').css('display','block');
 	var oo;
-	ota=40;
+	ota=0;
 	alert(ota);
 	
 	
